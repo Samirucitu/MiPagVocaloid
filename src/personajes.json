@@ -1,0 +1,166 @@
+[
+    {
+        "Nombre": "Gumi",
+        "Apellido": "Megpoid",
+        "Utaite": "Megumi Nakajima",
+        "Desarrolladora": "Internet Co., Ltd.",
+        "Categoria": "Vocaloid",
+        "Canciones": [
+            "Matryoshka",
+            "CartoonGirl",
+            "Yoidoreshirazu"
+        ]
+    },
+    {
+        "Nombre": "Miku",
+        "Apellido": "Hatsune",
+        "Utaite": "Saki Fujita",
+        "Desarrolladora": "Crypton Future Media",
+        "Categoria": "Vocaloid",
+        "Canciones": [
+            "Reincarnation Apple",
+            "Yamada Perfect",
+            "Suck It Up",
+            "God-ish",
+            "Love Attribute",
+            "Konton Boogie",
+            "Mind Brand",
+            "Aishite Aishite Aishite",
+            "AntiSystem's",
+            "Retry Now",
+            "Ghost Rule",
+            "Pokkan Karaa",
+            "BAKENOHANA",
+            "The Vampire",
+            "Aishiteitanoni",
+            "Monitoring",
+            "Shikabane no Odori",
+            "Bug",
+            "DARLING DANCE",
+            "Mis-Take RPG",
+            "Signaling",
+            "Matryoshka",
+            "Mrs. Pumpkin's Comical Dream",
+            "Ward Room 305",
+            "NO CONTROL",
+            "Flojera",
+            "Exorsist",
+            "Samsa",
+            "Baumkuchen_EndCredits",
+            "PPPP"
+        ]
+    },
+    {
+        "Nombre": "Kaito",
+        "Utaite": "Naoto Fuuga",
+        "Desarrolladora": "Crypton Future Media",
+        "Categoria": "Vocaloid"
+    },
+    {
+        "Nombre": "Luka",
+        "Apellido": "Megurine",
+        "Utaite": "Yuu Asakawa",
+        "Desarrolladora": "Crypton Future Media",
+        "Categoria": "Vocaloid"
+    },
+    {
+        "Nombre": "Meiko",
+        "Utaite": "Meiko Haigo",
+        "Desarrolladora": "Crypton Future Media",
+        "Categoria": "Vocaloid"
+    },
+    {
+        "Nombre": "Rin",
+        "Apellido": "Kagamine",
+        "Utaite": "Asami Shimoda",
+        "Desarrolladora": "Crypton Future Media",
+        "Categoria": "Vocaloid"
+    },
+    {
+        "Nombre": "Len",
+        "Apellido": "Kagamine",
+        "Utaite": "Asami Shimoda",
+        "Desarrolladora": "Crypton Future Media",
+        "Categoria": "Vocaloid"
+    },
+    {
+        "Nombre": "Flower",
+        "Desarrolladora": "Gynoid Co., Ltd.",
+        "Categoria": "Vocaloid",
+        "Canciones": [
+            "Venom",
+            "Shadow Shadow",
+            "D/N/A"
+        ]
+    },
+    {
+        "Nombre": "Uta",
+        "Apellido": "Utane",
+        "Desarrolladora": "Ameya/Ayame",
+        "Categoria": "Utaloid"
+    },
+    {
+        "Nombre": "Momo",
+        "Apellido": "Momone",
+        "Utaite": "Momoko Fujimoto",
+        "Desarrolladora": "momomomo‑P",
+        "Categoria": "Utaloid"
+    },
+    {
+        "Nombre": "Teto",
+        "Apellido": "Kasane",
+        "Utaite": "Oyamano Mayo",
+        "Desarrolladora": [
+            "Twindrill",
+            "AH-Software"
+        ],
+        "Categoria": "Utaloid",
+        "Canciones": [
+            "Yararara",
+            "Sell A Friend",
+            "D/N/A",
+            "Signaling",
+            "Mis-Take RPG",
+            "NO CONTROL",
+            "I want to be a saint",
+            "I'm talking to you! / Anta ni itten no!",
+            "Doomer",
+            "Tetoris",
+            "Baumkuchen_EndCredits",
+            "PPPP"
+        ]
+    },
+    {
+        "Nombre": "Neru",
+        "Apellido": "Akita",
+        "Desarrolladora": "Smith Hioka",
+        "Categoria": "Fanloid",
+        "Canciones": ["Baumkuchen_EndCredits"]
+    },
+    {
+        "Nombre": "Yuki",
+        "Apellido": "Kaai",
+        "Desarrolladora": "AH-Software",
+        "Categoria": "Vocaloid",
+        "Canciones": [
+            "Lag Train",
+            "Lost Umbrella",
+            "Relay Outer",
+            "MINAGOROSHI"
+        ]
+    },
+    {
+        "Nombre": "Mai",
+        "Utaite": "Honoka Kitta",
+        "Desarrolladora": "Dreamtonics",
+        "Categoria": "Synthesizer V",
+        "Canciones": ["Mis-Take RPG"]
+    },
+    {
+        "Nombre": "Ui",
+        "Utaite": "Shigure Ui",
+        "Desarrolladora": "INCOLORE",
+        "Categoria": "VoiSona",
+        "Canciones": ["Exorsist"]
+    }
+]
