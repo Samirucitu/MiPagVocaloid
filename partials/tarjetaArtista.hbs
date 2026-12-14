@@ -1,0 +1,21 @@
+<article id="{{nombre}}"
+    class="celdaArtista text-center size-62.5 rounded-full relative hover:scale-110 duration-300 transition-transform group group-focus-within">
+    <picture
+        class="inset-0 absolute transform-3d duration-300 group-hover:rotate-y-180 group-hover:opacity-0 group-focus-within:rotate-y-180 group-focus-within:opacity-0"
+        tabindex="0">
+        <img src="/img/{{img}}" class="object-contain size-full aspect-square rounded-full">
+    </picture>
+    <div
+        class="size-full absolute flex flex-col place-content-end rounded-b-2xl transform-3d rotate-y-180 duration-300 opacity-0 group-hover:opacity-100 group-hover:rotate-y-0 pointer-events-none group-hover:pointer-events-auto group-focus-within:opacity-100 group-focus-within:rotate-y-0 group-focus-within:pointer-events-auto">
+        <h2 class="text-xl bg-black rounded-t-2xl py-2">
+            <a href="/MiPagVocaloid/html/artistas/{{nombre}}/{{cancionesArtista}}.html">{{nombre}}</a>
+        </h2>
+        <ul class="bg-black rounded-b-2xl size-full py-4">
+            Algunas canciones que me gustan:
+            <li><a href="/MiPagVocaloid/html/artistas/{{nombre}}/{{cancionesdeartista}}/{{linkCancion1}}.html">{{cancion1}}</a></li>
+            <li><a href="/MiPagVocaloid/html/artistas/{{nombre}}/{{cancionesdeartista}}/{{linkCancion2}}.html">{{cancion2}}</a>
+            </li>
+            <li><a href="/MiPagVocaloid/html/artistas/{{nombre}}/{{cancionesdeartista}}/{{linkCancion3}}.html">{{cancion3}}</a></li>
+        </ul>
+    </div>
+</article>

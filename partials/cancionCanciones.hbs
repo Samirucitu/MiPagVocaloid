@@ -1,0 +1,15 @@
+<article class="celdaCancion border border-white/25 p-2 rounded-2xl gap-4">
+    <div>
+        <ul>
+            <h2 class="nombreCancion">{{nameCancion}}</h2>
+            <li class="cancionArtista">{{nameArtista}}</li>
+            <li class="cancionVoz">{{voces}}</li>
+        </ul>
+    </div>
+    <div class="MVdeCancion mt-4 max-w-3xl m-auto">
+        <iframe class="aspect-video" src="https://www.youtube.com/embed/{{linkKey}}"
+            title="YouTube video player" frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+</article>
