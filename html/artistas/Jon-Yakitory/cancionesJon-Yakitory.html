@@ -1,45 +1,21 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Canciones de Jon-Yakitori | Vocaloid & Más</title>
-    <script type="module" src="/src/general.ts"></script>
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet"
-        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap">
+{{>head}}
 </head>
 <body>
     {{>header}}
     <main>
-        <div class="tablas w-11/12">
-            <table class="relative w-full border border-collapse my-12 mx-0">
-                <thead>
-                    <caption class="p-4 font-sans text-2xl border" colspan="2">
-                        Algunas canciones de Jon-Yakitory que me gustan
-                    </caption>
-                </thead>
-                <tbody>
-                    <tr>
-                        <td class="border text-center p-4 font-playfair my-0 mx-auto content-start flex flex-col place-items-center">
-                            <a href="./cancionesdeJon-Yakitory/KontonBoogie.html">Konton Boogie</a>
-                        </td>
-                    </tr>
-                    <tr>
-                        <td class="border text-center p-4 font-playfair my-0 mx-auto content-start flex flex-col place-items-center">
-                            <a href="./cancionesdeJon-Yakitory/AntiSystems.html">AntiSystem's</a>
-                        </td>
-                    </tr>
-                    <tr>
-                        <td class="border text-center p-4 font-playfair my-0 mx-auto content-start flex flex-col place-items-center">
-                            <a href="./cancionesdeJon-Yakitory/YamadaPerfect.html">Yamada Perfect</a>
-                        </td>
-                    </tr>
-                </tbody>
-            </table>
-        </div>
+        {{>cancionesArtista
+            nombreArtista="Jon-Yakitory"
+            carpetadeartista="cancionesdeJon-Yakitory"
+            linkCancion1="KontonBoogie"
+            nombreCancion1="Konton Boogie"
+            linkCancion2="AntiSystems"
+            nombreCancion2="AntiSystem's"
+            linkCancion3="YamadaPerfect"
+            nombreCancion3="Yamada Perfect"
+        }}
     </main>
     {{>footer}}
 </body>

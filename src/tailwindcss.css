@@ -1,20 +1,22 @@
 @import "tailwindcss";
-@theme{
+
+@theme {
     --size-px50: 50px;
     --breakpoint-px630: 630px;
     --height-vh20: 20vh;
     --height-vh40: 40vh;
-    --grid-template-rows-indice: 1.5em minmax(0,0fr);
+    --grid-template-rows-indice: 1.5em minmax(0, 0fr);
     --grid-template-rows-indiceabierto: 1.5em minmax(0, 1fr);
     --inset-vh10: 10vh;
-    --max-width-prcnt75: 75%;
     --height-vh70: 70vh;
+    --grid-template-columns-personajes: repeat(auto-fill, 250px);
 }
 
 html {
     scroll-behavior: smooth;
 }
-body{
+
+body {
     background-color: rgba(0, 0, 0, .9);
     color: white;
     font-family: "Playfair Display";
@@ -23,14 +25,17 @@ body{
     min-height: 100vh;
     max-width: 100vw;
     gap: 1rem;
-    header{
+
+    header {
         display: flex;
         justify-content: space-between;
         width: 100%;
         position: relative;
     }
-    main{
+
+    main {
         max-width: 100vw;
+        min-width: 0;
         min-height: 100vh;
         display: flex;
         flex-direction: column;
@@ -38,23 +43,28 @@ body{
         align-items: center;
         position: relative;
     }
-    footer{
+
+    footer {
         position: relative;
-        p{
+
+        p {
             font-size: .8rem;
             padding: 5px;
         }
     }
 }
-.banner{
+
+.banner {
     background-position: 0 28%;
 }
+
 .lista {
     ol {
         counter-reset: item;
 
         li {
             counter-increment: item;
+
             ol {
                 counter-reset: subitem;
 
@@ -67,6 +77,21 @@ body{
                 }
             }
         }
+    }
+}
+
+.carruselPersonajes{
+    &:hover ul{
+        animation-play-state: paused;
+    }
+    ul{
+        animation: slideCarrusel 8000ms linear infinite;
+    }
+} 
+
+@keyframes slideCarrusel {
+    to{
+        transform: translateX(-100%);
     }
 }
 @view-transition {

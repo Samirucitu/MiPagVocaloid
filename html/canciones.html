@@ -1,116 +1,75 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mi galeria de favs de Vocaloid y más</title>
-    <script type="module" src="/src/general.ts"></script>
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet"
-        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap">
+    {{>head}}
 </head>
 <body>
     {{>header}}
 
     <main>
         {{>toTopDesktop}}
-        <div class="tablas w-5/6">
-            <table class="relative w-full border border-collapse my-12 mx-0">
-                <thead>
-                    <caption class="p-4 font-sans text-2xl border" colspan="2">Canciones</caption>
-                    <tr>
-                        <th class="border text-center p-4 font-playfair my-0 mx-auto">canciones que tambien me gustan</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <td class="border text-center p-4 font-playfair my-0 mx-auto content-start flex flex-col place-items-center">
-                            <span class="w-max" title="Nombre de la canción">NO CONTROL</span>
-                            <span class="w-max" title="Artista">VnaneP</span> 
-                            <span class="w-max" title="Voces">Hatsune Miku y Kasane Teto</span>
-                            <div class="MVdeCancion mt-4 w-full">
-                                <iframe class="m-auto aspect-video max-w-xl" src="https://www.youtube.com/embed/sZqxlvLFXdM?si=6OYm2MMyGgmZc20Q" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-                            </div>
-                        </td>
-                        <td class="border text-center p-4 font-playfair my-0 mx-auto content-start flex flex-col place-items-center">
-                            <span class="w-max" title="Nombre de la canción">Flojera</span>
-                            <span class="w-max" title="Artista">Rosé</span> 
-                            <span class="w-max" title="Voces">Hatsune Miku</span>
-                            <div class="MVdeCancion mt-4 w-full">
-                                <iframe class="m-auto aspect-video max-w-xl" src="https://www.youtube.com/embed/cbcG7amUxhk?si=H7s8MxKaUY9rT3H5" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-                            </div>
-                        </td>
-                        <td class="border text-center p-4 font-playfair my-0 mx-auto content-start flex flex-col place-items-center">
-                            <span class="w-max" title="Nombre de la canción">Exorsist / Akumabarai</span>
-                            <span class="w-max" title="Artista">Something's off with my Vocaloid</span> 
-                            <span class="w-max" title="Voces">Ui, Hatsune Miku, Gemini</span>
-                            <div class="MVdeCancion mt-4 w-full">
-                                <iframe class="m-auto aspect-video max-w-xl" src="https://www.youtube.com/embed/TzH5BsJj81Y?si=KHT_v1OPIt2AqAKt" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-                            </div>
-                        </td>
-                        <td class="border text-center p-4 font-playfair my-0 mx-auto content-start flex flex-col place-items-center">
-                            <span class="w-max" title="Nombre de la canción">Samsa</span>
-                            <span class="w-max" title="Artista">Teniwoha</span> 
-                            <span class="w-max" title="Voces">Hatsune Miku</span>
-                            <div class="MVdeCancion mt-4 w-full">
-                                <iframe class="m-auto aspect-video max-w-xl" src="https://www.youtube.com/embed/q90SFMi8aUg?si=bFqACGtHfuAoLDmz" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-                            </div>
-                        </td>
-                        <td class="border text-center p-4 font-playfair my-0 mx-auto content-start flex flex-col place-items-center">
-                            <span class="w-max" title="Nombre de la canción">I want to be a saint</span>
-                            <span class="w-max" title="Artista"> Shaito</span> 
-                            <span class="w-max" title="Voces">Kasane Teto</span>
-                            <div class="MVdeCancion mt-4 w-full">
-                                <iframe class="m-auto aspect-video max-w-xl" src="https://www.youtube.com/embed/hrBjKBPNi1c?si=G2eM7u1dN3CI0cud" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-                            </div>
-                        </td>
-                        <td class="border text-center p-4 font-playfair my-0 mx-auto content-start flex flex-col place-items-center">
-                            <span class="w-max" title="Nombre de la canción">I'm talking to you! / anta ni itten no!</span>
-                            <span class="w-max" title="Artista">Pinnata</span> 
-                            <span class="w-max" title="Voces"> Kasane Teto</span>
-                            <div class="MVdeCancion mt-4 w-full">
-                                <iframe class="m-auto aspect-video max-w-xl" src="https://www.youtube.com/embed/V4elF7---KQ?si=iUhQp2Au2t3g-fSd" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-                            </div>
-                        </td>
-                        <td class="border text-center p-4 font-playfair my-0 mx-auto content-start flex flex-col place-items-center">
-                            <span class="w-max" title="Nombre de la canción">Doomer</span>
-                            <span class="w-max" title="Artista">Tokyo Manaka</span> 
-                            <span class="w-max" title="Voces">Kasane Teto</span>
-                            <div class="MVdeCancion mt-4 w-full">
-                                <iframe class="m-auto aspect-video max-w-xl" src="https://www.youtube.com/embed/YcO-MxPf_Vg?si=PWkEzsrjXPL9QQRm" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-                            </div>
-                        </td>
-                        
-                        <td class="border text-center p-4 font-playfair my-0 mx-auto content-start flex flex-col place-items-center">
-                            <span class="w-max" title="Nombre de la canción">Tetoris</span>
-                            <span class="w-max" title="Artista">Hiiragi Magnetite</span> 
-                            <span class="w-max" title="Voces">Kasane Teto</span>
-                            <div class="MVdeCancion mt-4 w-full">
-                                <iframe class="m-auto aspect-video max-w-xl" src="https://www.youtube.com/embed/Soy4jGPHr3g?si=2kvvZ5pKx3xsSqFq" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-                            </div>
-                        </td>
-                        <td class="border text-center p-4 font-playfair my-0 mx-auto content-start flex flex-col place-items-center">
-                            <span class="w-max" title="Nombre de la canción">Baumkuchen_EndCredits</span>
-                            <span class="w-max" title="Artista">Amala</span> 
-                            <span class="w-max" title="Voces">Kasane Teto, Hatsune Miku, Akita Neru</span>
-                            <div class="MVdeCancion mt-4 w-full">
-                                <iframe class="m-auto aspect-video max-w-xl" src="https://www.youtube.com/embed/JoVoSWxOgG8?si=GZPv-bc0rIxII8cl" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-                            </div>
-                        </td>
-                        <td class="border text-center p-4 font-playfair my-0 mx-auto content-start flex flex-col place-items-center">
-                            <span class="w-max" title="Nombre de la canción">PPPP</span>
-                            <span class="w-max" title="Artista">TAK</span> 
-                            <span class="w-max" title="Voces">Hatsune Miku, Kasane Teto</span>
-                            <div class="MVdeCancion mt-4 w-full">
-                                <iframe class="m-auto aspect-video max-w-xl" src="https://www.youtube.com/embed/8Cm-7oCq9HA?si=JC3mMcvwunToGM0u" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-                            </div>
-                        </td>
-                    </tr>
-                </tbody>
-            </table>
-        </div>
+        <section class="tablaCanciones size-3/4 text-center flex flex-col gap-4">
+            {{>cancionCanciones
+                nameCancion="NO CONTROL"
+                nameArtista="VnaneP"
+                voces="Hatsune Miku y Kasane Teto"
+                linkKey="sZqxlvLFXdM?si=6OYm2MMyGgmZc20Q"
+            }}
+            {{>cancionCanciones
+                nameCancion="Flojera"
+                nameArtista="Rosé"
+                voces="Hatsune Miku"
+                linkKey="cbcG7amUxhk?si=H7s8MxKaUY9rT3H5"
+            }}
+            {{>cancionCanciones
+                nameCancion="Exorsist"
+                nameArtista="Something's off with my Vocaloid"
+                voces="Ui, Hatsune Miku, Gemini"
+                linkKey="TzH5BsJj81Y?si=KHT_v1OPIt2AqAKt"
+            }}
+            {{>cancionCanciones
+                nameCancion="Samsa"
+                nameArtista="Teniwoha"
+                voces="Hatsune Miku"
+                linkKey="q90SFMi8aUg?si=bFqACGtHfuAoLDmz"
+            }}
+            {{>cancionCanciones
+                nameCancion="I want to be a saint"
+                nameArtista="Shaito"
+                voces="Kasane Teto"
+                linkKey="hrBjKBPNi1c?si=G2eM7u1dN3CI0cud"
+            }}
+            {{>cancionCanciones
+                nameCancion="I'm talking to you! / Anta ni itten no!"
+                nameArtista="Pinnata"
+                voces="Kasane Teto"
+                linkKey="V4elF7---KQ?si=iUhQp2Au2t3g-fSd"
+            }}
+            {{>cancionCanciones
+                nameCancion="Doomer"
+                nameArtista="Tokyo Manaka"
+                voces="Kasane Teto"
+                linkKey="YcO-MxPf_Vg?si=PWkEzsrjXPL9QQRm"
+            }}
+            {{>cancionCanciones
+                nameCancion="Tetoris"
+                nameArtista="Hiiragi Magnetite"
+                voces="Kasane Teto"
+                linkKey="Soy4jGPHr3g?si=2kvvZ5pKx3xsSqFq"
+            }}
+            {{>cancionCanciones
+                nameCancion="Baumkuchen_EndCredits"
+                nameArtista="Amala"
+                voces="Kasane Teto, Hatsune Miku, Akita Neru"
+                linkKey="Dz5rALpx06M?si=ZjmuI_fcBBlmGkTg"
+            }}
+            {{>cancionCanciones
+                nameCancion="PPPP"
+                nameArtista="TAK"
+                voces="Hatsune Miku, Kasane Teto"
+                linkKey="8Cm-7oCq9HA?si=JC3mMcvwunToGM0u"
+            }}
+        </section>
         {{>toTopMovil}}
     </main>
 

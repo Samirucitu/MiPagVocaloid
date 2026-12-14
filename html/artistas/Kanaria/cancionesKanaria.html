@@ -1,45 +1,21 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Canciones de Kanaria | Vocaloid & Más</title>
-    <script type="module" src="/src/general.ts"></script>
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet"
-        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap">
+{{>head}}
 </head>
 <body>
     {{>header}}
     <main>
-        <div class="tablas w-11/12">
-            <table class="relative w-full border border-collapse my-12 mx-0">
-                <thead>
-                    <caption class="p-4 font-sans text-2xl border" colspan="2">
-                        Algunas canciones de Kanaria que me gustan
-                    </caption>
-                </thead>
-                <tbody>
-                    <tr>
-                        <td class="border text-center p-4 font-playfair my-0 mx-auto content-start flex flex-col place-items-center">
-                            <a href="./cancionesdekanaria/BRAIN.html">BRAIN</a>
-                        </td>
-                    </tr>
-                    <tr>
-                        <td class="border text-center p-4 font-playfair my-0 mx-auto content-start flex flex-col place-items-center">
-                            <a href="./cancionesdekanaria/CartoonGirl.html">CartoonGirl</a>
-                        </td>
-                    </tr>
-                    <tr>
-                        <td class="border text-center p-4 font-playfair my-0 mx-auto content-start flex flex-col place-items-center">
-                            <a href="./cancionesdekanaria/Yoidoreshirazu.html">Yoidoreshirazu</a>
-                        </td>
-                    </tr>
-                </tbody>
-            </table>
-        </div>
+        {{>cancionesArtista
+            nombreArtista="Kanaria"
+            carpetadeartista="cancionesdekanaria"
+            linkCancion1="BRAIN"
+            nombreCancion1="BRAIN"
+            linkCancion2="CartoonGirl"
+            nombreCancion2="CartoonGirl"
+            linkCancion3="Yoidoreshirazu"
+            nombreCancion3="Yoidoreshirazu"
+        }}
     </main>
     {{>footer}}
 </body>

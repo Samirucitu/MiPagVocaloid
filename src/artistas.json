@@ -89,5 +89,45 @@
         "KontonBoogie.html",
         "AntiSystems.html",
         "YamadaPerfect.html"
-    ]}
+    ]},
+    {
+        "nombre": "VnaneP",
+        "canciones": ["NO CONTROL"]
+    },
+    {
+        "nombre": "Rosé",
+        "canciones": ["Flojera"]
+    },
+    {
+        "nombre": "Something's off with my Vocaloid",
+        "canciones": ["Exorsist"]
+    },
+    {
+        "nombre": "Teniwoha",
+        "canciones": ["Samsa"]
+    },
+    {
+        "nombre": "Shaito",
+        "canciones": ["I want to be a saint"]
+    },
+    {
+        "nombre": "Pinnata",
+        "canciones": ["I'm talking to you! / Anta ni itten no!"]
+    },
+    {
+        "nombre": "Tokyo Manaka",
+        "canciones": ["Doomer"]
+    },
+    {
+        "nombre": "Hiiragi Magnetite",
+        "canciones": ["Tetoris"]
+    },
+    {
+        "nombre": "Amala",
+        "canciones": ["Baumkuchen_EndCredits"]
+    },
+    {
+        "nombre": "TAK",
+        "canciones": ["PPPP"]
+    }
 ]
