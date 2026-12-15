@@ -62,102 +62,17 @@
             </article>
         </section>
         <section class="tablaPersonajes grid gap-8 grid-cols-personajes w-5/6 justify-center relative">
-            {{>tarjetaPersonaje
-            id="MegpoidGumi"
-            categoria="vocaloid"
-            nombre="Gumi"
-            link="gumi"
-            img="GUMI_V7.webp"
-            FromTo="from-green-700 to-green-300"
-            }}
-            {{>tarjetaPersonaje
-            id="HatsuneMiku"
-            categoria="vocaloid"
-            nombre="Miku"
-            link="miku"
-            img="Hatsune_miku_v6.webp"
-            FromTo="from-teal-600 to-teal-400"
-            }}
-            {{>tarjetaPersonaje
-            id="Kaito"
-            categoria="vocaloid"
-            nombre="Kaito"
-            link="kaito"
-            img="KAITO_SP.webp"
-            FromTo="from-blue-900 to-blue-400"
-            }}
-            {{>tarjetaPersonaje
-            id="MegurineLuka"
-            categoria="vocaloid"
-            nombre="Luka"
-            link="luka"
-            img="LUKA_SP.webp"
-            FromTo="from-pink-400 to-pink-300"
-            }}
-            {{>tarjetaPersonaje
-            id="Meiko"
-            categoria="vocaloid"
-            nombre="Meiko"
-            link="meiko"
-            img="MEIKO_SP.webp"
-            FromTo="from-red-900 to-red-600"
-            }}
-            {{>tarjetaPersonaje
-            id="KagamineRin"
-            categoria="vocaloid"
-            nombre="Rin"
-            link="rin"
-            img="Kagamine_Rin.png"
-            FromTo="from-orange-700 to-orange-400"
-            }}
-            {{>tarjetaPersonaje
-            id="KagamineLen"
-            categoria="vocaloid"
-            nombre="Len"
-            link="len"
-            img="Kagamine_Len_V2.png"
-            FromTo="from-yellow-600 to-yellow-300"
-            }}
-            {{>tarjetaPersonaje
-            id="Flower"
-            categoria="vocaloid"
-            nombre="Flower"
-            link="flower"
-            img="V4flower.webp"
-            FromTo="from-purple-500 to-purple-200"
-            }}
-            {{>tarjetaPersonaje
-            id="Defoko"
-            categoria="utaloid"
-            nombre="Defoko"
-            link="defoko"
-            img="Defoko_illust.webp"
-            FromTo="from-purple-900 to-purple-600"
-            }}
-            {{>tarjetaPersonaje
-            id="MomoneMomo"
-            categoria="utaloid"
-            nombre="Momo"
-            link="momo"
-            img="Momo_350x1000.webp"
-            FromTo="from-rose-600 to-rose-300"
-            }}
-            {{>tarjetaPersonaje
-            id="KasaneTeto"
-            categoria="utaloid"
-            nombre="Teto"
-            link="teto"
-            img="Teto22.webp"
-            FromTo="from-rose-900 to-rose-600"
-            }}
-            {{>tarjetaPersonaje
-            id="AkitaNeru"
-            categoria="fanloid"
-            nombre="Neru"
-            link="neru"
-            img="Neru_2013_by_smith_hioka.webp"
-            FromTo="from-amber-600 to-amber-400"
-            }}
+            {{#each personaje}}
+                {{>tarjetaPersonaje
+                    id=Id
+                    categoria=Categoria
+                    apellido=Apellido
+                    nombre=Nombre
+                    link=Link
+                    img=Img
+                    FromTo=FromTo
+                }}
+            {{/each}}
         </section>
         {{>toTopMovil}}
     </main>

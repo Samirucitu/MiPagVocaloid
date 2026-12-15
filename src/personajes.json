@@ -1,10 +1,15 @@
 [
     {
+        "Id": "MegpoidGumi",
         "Nombre": "Gumi",
         "Apellido": "Megpoid",
         "Utaite": "Megumi Nakajima",
         "Desarrolladora": "Internet Co., Ltd.",
         "Categoria": "Vocaloid",
+        "Link": "gumi",
+        "Img": "GUMI_V7.webp",
+        "FromTo": "from-green-700 to-green-300",
+        "Shadow-Personaje":"drop-shadow-green-700",
         "Canciones": [
             "Matryoshka",
             "CartoonGirl",
@@ -12,11 +17,16 @@
         ]
     },
     {
+        "Id": "HatsuneMiku",
         "Nombre": "Miku",
         "Apellido": "Hatsune",
         "Utaite": "Saki Fujita",
         "Desarrolladora": "Crypton Future Media",
         "Categoria": "Vocaloid",
+        "Link": "miku",
+        "Img": "Hatsune_miku_v6.webp",
+        "FromTo": "from-teal-600 to-teal-400",
+        "Shadow-Personaje": "drop-shadow-teal-600",
         "Canciones": [
             "Reincarnation Apple",
             "Yamada Perfect",
@@ -51,42 +61,73 @@
         ]
     },
     {
+        "Id": "Kaito",
         "Nombre": "Kaito",
         "Utaite": "Naoto Fuuga",
         "Desarrolladora": "Crypton Future Media",
-        "Categoria": "Vocaloid"
+        "Categoria": "Vocaloid",
+        "Link": "kaito",
+        "Img": "KAITO_SP.webp",
+        "FromTo": "from-blue-900 to-blue-400",
+        "Shadow-Personaje": "drop-shadow-blue-900"
     },
     {
+        "Id": "MegurineLuka",
         "Nombre": "Luka",
         "Apellido": "Megurine",
         "Utaite": "Yuu Asakawa",
         "Desarrolladora": "Crypton Future Media",
-        "Categoria": "Vocaloid"
+        "Categoria": "Vocaloid",
+        "Link": "luka",
+        "Img": "LUKA_SP.webp",
+        "FromTo": "from-pink-400 to-pink-300",
+        "Shadow-Personaje": "drop-shadow-pink-400"
     },
     {
+        "Id": "Meiko",
         "Nombre": "Meiko",
         "Utaite": "Meiko Haigo",
         "Desarrolladora": "Crypton Future Media",
-        "Categoria": "Vocaloid"
+        "Categoria": "Vocaloid",
+        "Link": "meiko",
+        "Img": "MEIKO_SP.webp",
+        "FromTo": "from-red-900 to-red-600",
+        "Shadow-Personaje": "drop-shadow-red-900"
     },
     {
+        "Id": "KagamineRin",
         "Nombre": "Rin",
         "Apellido": "Kagamine",
         "Utaite": "Asami Shimoda",
         "Desarrolladora": "Crypton Future Media",
-        "Categoria": "Vocaloid"
+        "Categoria": "Vocaloid",
+        "Link": "rin",
+        "Img": "Kagamine_Rin.png",
+        "FromTo": "from-orange-700 to-orange-400",
+        "Shadow-Personaje": "drop-shadow-orange-700"
     },
     {
+        "Id": "KagamineLen",
         "Nombre": "Len",
         "Apellido": "Kagamine",
         "Utaite": "Asami Shimoda",
         "Desarrolladora": "Crypton Future Media",
-        "Categoria": "Vocaloid"
+        "Categoria": "Vocaloid",
+        "Link": "len",
+        "Img": "Kagamine_Len_V2.png",
+        "FromTo": "from-yellow-600 to-yellow-300",
+        "Shadow-Personaje": "drop-shadow-yellow-600"
     },
     {
+        "Id": "Flower",
         "Nombre": "Flower",
+        "Utaite": "No revelado",
         "Desarrolladora": "Gynoid Co., Ltd.",
         "Categoria": "Vocaloid",
+        "Link": "flower",
+        "Img": "V4flower.webp",
+        "FromTo": "from-purple-500 to-purple-200",
+        "Shadow-Personaje": "drop-shadow-purple-500",
         "Canciones": [
             "Venom",
             "Shadow Shadow",
@@ -94,19 +135,31 @@
         ]
     },
     {
+        "Id": "Defoko",
         "Nombre": "Uta",
         "Apellido": "Utane",
+        "Utaite": "Voz 100% sintética",
         "Desarrolladora": "Ameya/Ayame",
-        "Categoria": "Utaloid"
+        "Categoria": "Utaloid",
+        "Link": "defoko",
+        "Img": "Defoko_illust.webp",
+        "FromTo": "from-purple-900 to-purple-600",
+        "Shadow-Personaje": "drop-shadow-purple-900"
     },
     {
+        "Id": "MomoneMomo",
         "Nombre": "Momo",
         "Apellido": "Momone",
         "Utaite": "Momoko Fujimoto",
         "Desarrolladora": "momomomo‑P",
-        "Categoria": "Utaloid"
+        "Categoria": "Utaloid",
+        "Link": "momo",
+        "Img": "Momo_350x1000.webp",
+        "FromTo": "from-rose-600 to-rose-300",
+        "Shadow-Personaje": "drop-shadow-rose-300"
     },
     {
+        "Id": "KasaneTeto",
         "Nombre": "Teto",
         "Apellido": "Kasane",
         "Utaite": "Oyamano Mayo",
@@ -115,6 +168,10 @@
             "AH-Software"
         ],
         "Categoria": "Utaloid",
+        "Link": "teto",
+        "Img": "Teto22.webp",
+        "FromTo": "from-rose-900 to-rose-600",
+        "Shadow-Personaje": "drop-shadow-rose-600",
         "Canciones": [
             "Yararara",
             "Sell A Friend",
@@ -131,17 +188,29 @@
         ]
     },
     {
+        "Id": "AkitaNeru",
         "Nombre": "Neru",
         "Apellido": "Akita",
+        "Utaite": "sin voz",
         "Desarrolladora": "Smith Hioka",
         "Categoria": "Fanloid",
+        "Link": "neru",
+        "Img": "Neru_2013_by_smith_hioka.webp",
+        "FromTo": "from-amber-600 to-amber-400",
+        "Shadow-Personaje": "drop-shadow-amber-400",
         "Canciones": ["Baumkuchen_EndCredits"]
     },
     {
+        "Id": "KaaiYuki",
         "Nombre": "Yuki",
         "Apellido": "Kaai",
+        "Utaite": "No revelado",
         "Desarrolladora": "AH-Software",
         "Categoria": "Vocaloid",
+        "Link": "yuki",
+        "Img": "Kaai_Yuki_V4.webp",
+        "FromTo": "from-rose-700 to-rose-500",
+        "Shadow-Personaje":"drop-shadow-rose-400",
         "Canciones": [
             "Lag Train",
             "Lost Umbrella",
@@ -150,17 +219,27 @@
         ]
     },
     {
+        "Id": "Mai",
         "Nombre": "Mai",
         "Utaite": "Honoka Kitta",
         "Desarrolladora": "Dreamtonics",
-        "Categoria": "Synthesizer V",
+        "Categoria": "SynthV",
+        "Link": "mai",
+        "Img": "Synthesizer_v_mai.webp",
+        "FromTo": "from-rose-500 to-amber-200",
+        "Shadow-Personaje": "drop-shadow-zinc-700",
         "Canciones": ["Mis-Take RPG"]
     },
     {
+        "Id": "Ui",
         "Nombre": "Ui",
         "Utaite": "Shigure Ui",
         "Desarrolladora": "INCOLORE",
         "Categoria": "VoiSona",
+        "Link": "ui",
+        "Img": "Ui_profile.webp",
+        "FromTo": "from-black to-white",
+        "Shadow-Personaje": "drop-shadow-zinc-500",
         "Canciones": ["Exorsist"]
     }
 ]

@@ -3,7 +3,7 @@ import tailwindcss from '@tailwindcss/vite'
 import { resolve, relative } from 'node:path'
 import { readdirSync } from 'node:fs'
 import handlebars from 'vite-plugin-handlebars';
-
+import personajes from './src/personajes.json';
 
 function getHtmlInputs(
     directory: string,
@@ -36,7 +36,9 @@ function getHtmlInputs(
 export default defineConfig({
     base: '/MiPagVocaloid/',
     plugins: [handlebars({
-        partialDirectory: resolve(import.meta.dirname, 'partials')
+        partialDirectory: resolve(import.meta.dirname, 'partials'),
+        context: { personaje: personajes, },
+        helpers: { eq: (a: unknown, b: unknown) => a === b, },
     }), tailwindcss()],
     build: {
         rollupOptions: {
