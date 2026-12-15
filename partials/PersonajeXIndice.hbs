@@ -1,0 +1,13 @@
+{{#each personaje}}
+    {{#if (eq @index ../indice)}}
+        {{>Personaje
+            imgPersonaje=Img
+            colorPersonaje=Shadow-Personaje
+            apellidoPersonaje=Apellido
+            nombrePersonaje=Nombre
+            misPalabrasXD=../MisPalabrasXD
+            vozBy=Utaite
+            Desarrolladora=Desarrolladora
+        }}
+    {{/if}}
+{{/each}}
