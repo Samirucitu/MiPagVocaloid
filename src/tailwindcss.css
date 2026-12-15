@@ -85,7 +85,7 @@ body {
         animation-play-state: paused;
     }
     ul{
-        animation: slideCarrusel 8000ms linear infinite;
+        animation: slideCarrusel 15000ms linear infinite;
     }
 } 
 
