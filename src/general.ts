@@ -1,4 +1,6 @@
 import './tailwindcss.css';
+import artistas from './artistas.json'
+import personajes from './personajes.json'
 
 //menu desplegable
 const menuDesplegable = document.querySelector("#menuDesplegable") as Element;
@@ -37,7 +39,6 @@ if (bannerGeneral) {
 }
 
 //flechasNavArtist en canciones de artistas
-import artistas from './artistas.json'
 const arrowAnterior: Element = document.querySelector(".anterior") as Element;
 const arrowSiguiente: Element = document.querySelector(".siguiente") as Element;
 arrowAnterior?.addEventListener("click", () => {
@@ -99,12 +100,29 @@ if (document.querySelector(".carruselDeTarjetas")) {
 //filtrado de personajes
 if (document.querySelector(".buscadorFiltro")) {
     const sintetizadorDeVoz = document.querySelector("#sintetizadorDeVoz") as HTMLSelectElement;
+    addOptsSelect()
     const celdaPersonajes = document.querySelectorAll<HTMLElement>(".celdaPersonaje");
     const listaDeSugerencias = document.querySelector(".listaDeSugerencias") as HTMLUListElement;
     addSugerencias()
     const sugerencias = document.querySelectorAll<HTMLElement>(".listaDeSugerencias>li");
     const searchInput = document.querySelector("#barraBusqueda") as HTMLInputElement;
     const btnInputSearch = document.querySelector(".btnInputSearch") as HTMLButtonElement;
+
+    function addOptsSelect() {
+        let categoriasDePersonajes: string[] = [];
+        personajes.forEach((personaje) => {
+            const categoriaActual = personaje.Categoria;
+            if (!categoriasDePersonajes.includes(categoriaActual)) {
+                categoriasDePersonajes.push(categoriaActual);
+            };
+        })
+        categoriasDePersonajes.forEach((categoria) => {
+            const elementoOptDeSelect = document.createElement("option");
+            elementoOptDeSelect.value = categoria;
+            elementoOptDeSelect.textContent = categoria
+            sintetizadorDeVoz.appendChild(elementoOptDeSelect);
+        })
+    }
 
     function addSugerencias() {
         celdaPersonajes.forEach((celda) => {
@@ -117,8 +135,8 @@ if (document.querySelector(".buscadorFiltro")) {
     }
 
     function aplicarFiltros() {
-        const categoria = sintetizadorDeVoz.value.toLowerCase();
-        const busqueda = searchInput.value.trim().toLowerCase();
+        const categoria: string = sintetizadorDeVoz.value;
+        const busqueda: string = searchInput.value.trim().toLowerCase();
 
         celdaPersonajes.forEach((celda) => {
             const coincideCategoria: boolean = categoria === "" || celda.classList.contains(categoria);
@@ -127,10 +145,10 @@ if (document.querySelector(".buscadorFiltro")) {
             celda.classList.toggle("hidden", !coincideCategoria || !coincideBusqueda);
         })
     }
-    //filtrador select
+    //filtrador / select 
     sintetizadorDeVoz.addEventListener("change", aplicarFiltros);
 
-    //filtrador barraDeBusqueda enterFiltro
+    //filtrador / barraDeBusqueda / enterFiltro
     searchInput.addEventListener("input", () => {
         const busqueda = searchInput.value.trim().toLowerCase();
         sugerencias.forEach((sugerencia) => {
@@ -144,12 +162,12 @@ if (document.querySelector(".buscadorFiltro")) {
             aplicarFiltros()
         }
     });
-    //filtrador barraDeBusqueda btnFiltro
+    //filtrador / barraDeBusqueda / btnFiltro
     btnInputSearch.addEventListener("click", () => {
         aplicarFiltros()
     })
 
-    //filtrador barraDeBusqueda sugerencias
+    //filtrador / barraDeBusqueda / sugerencias
     sugerencias.forEach((sugerencia) => {
         function enterFiltroSugerencias() {
             searchInput.value = sugerencia.textContent;
@@ -172,7 +190,7 @@ if (document.querySelector(".carruselAutomatico")) {
     const ulCarruselPersonajes = document.querySelector(".carruselPersonajes>ul") as HTMLElement;
     const ulCarruselPersonajes2 = document.querySelector(".carruselPersonajes>.s2nd")
     function addImgs(ul?: number) {
-        function addImg(sec2?:boolean) {
+        function addImg(sec2?: boolean) {
             imgs.forEach((img) => {
                 const idDePersonaje = img.parentElement?.parentElement?.id;
                 const liDeImg = document.createElement("li") as HTMLLIElement;
