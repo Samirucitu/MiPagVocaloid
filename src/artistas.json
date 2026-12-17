@@ -1,133 +1,243 @@
 [
     {
-        "nombre": "Maretu",
-        "canciones": [
-        "MindBrand.html",
-        "Aishiteitanoni.html",
-        "SIU.html"
-    ]},
-    {
-        "nombre":"Deco27",
-        "canciones": [
-        "GhostRule.html",
-        "TheVampire.html",
-        "Monitoring.html"
-    ]},
-    {
-        "nombre":"Hachi",
-        "canciones": [
-        "Matryoshka.html",
-        "WardRoom305.html",
-        "MrsPumpkinsComicaldream.html"
-    ]},
-    {
-        "nombre":"Kikuo",
-        "canciones": [
-        "shikabanenoodori.html",
-        "aishiteaishiteaishite.html",
-        "pokkankaraa.html"
-    ]},
-    {
-        "nombre":"Azari",
-        "canciones": [
-        "DNA.html",
-        "SellAFriend.html",
-        "ShadowShadow.html"
-    ]},
-    {
-        "nombre":"Eve",
-        "canciones": [
-        "Insomnia.html",
-        "GhostAvenue.html",
-        "TokyoGhetto.html"
-    ]},
-    {
-        "nombre":"PinocchioP",
-        "canciones": [
-        "God-ish.html",
-        "LoveAttribute.html",
-        "ReincarnationApple.html"
-    ]},
-    {
-        "nombre":"Inabakumori",
-        "canciones": [
-        "LagTrain.html",
-        "LostUmbrella.html",
-        "RelayOuter.html"
-    ]},
-    {
-        "nombre":"ABM",
-        "canciones": [
-        "Yararara.html",
-        "Signaling.html",
-        "Mis-TakeRPG.html"
-    ]},
-    {
-        "nombre":"NAKISO",
-        "canciones": [
-        "RetryNow.html",
-        "BAKENOHANA.html",
-        "MINAGOROSHI.html"
-    ]},
-    {
-        "nombre":"Kanaria",
-        "canciones": [
-        "BRAIN.html",
-        "CartoonGirl.html",
-        "Yoidoreshirazu.html"
-    ]},
-    {
-        "nombre":"Kairikibear",
-        "canciones": [
-        "Venom.html",
-        "Bug.html",
-        "DARLINGDANCE.html"
-    ]},
-    {
-        "nombre":"Jon-Yakitori",
-        "canciones": [
-        "KontonBoogie.html",
-        "AntiSystems.html",
-        "YamadaPerfect.html"
-    ]},
-    {
-        "nombre": "VnaneP",
-        "canciones": ["NO CONTROL"]
+        "enArtistas": [
+            {
+                "nombre": "Maretu",
+                "img": "Maretu_ArtVocaloid.jpg",
+                "paginaCanciones": "cancionesMaretu",
+                "carpetaDeCanciones": "cancionesdemaretu",
+                "canciones": [
+                    "Mind Brand",
+                    "Aishiteitanoni",
+                    "SIU"
+                ]
+            },
+            {
+                "nombre": "Deco27",
+                "img": "Deco27_ArtVocaloid.jpg",
+                "paginaCanciones": "cancionesdeco",
+                "carpetaDeCanciones": "cancionesdedeco27",
+                "canciones": [
+                    "GhostRule",
+                    "TheVampire",
+                    "Monitoring"
+                ]
+            },
+            {
+                "nombre": "Hachi",
+                "img": "Hachi_ArtVocaloid.jpg",
+                "paginaCanciones": "cancioneshachi",
+                "carpetaDeCanciones": "cancionesdehachi",
+                "canciones": [
+                    "Matryoshka",
+                    "WardRoom305",
+                    "MrsPumpkinsComicaldream"
+                ]
+            },
+            {
+                "nombre": "Kikuo",
+                "img": "Kikuo_ArtVocaloid.webp",
+                "paginaCanciones": "cancionesKikuo",
+                "carpetaDeCanciones": "cancionesdekikuo",
+                "canciones": [
+                    "shikabanenoodori",
+                    "aishiteaishiteaishite",
+                    "pokkankaraa"
+                ]
+            },
+            {
+                "nombre": "Azari",
+                "img": "Azari_ArtVocaloid.jpg",
+                "paginaCanciones": "cancionesAzari",
+                "carpetaDeCanciones": "cancionesdeazari",
+                "canciones": [
+                    "DNA",
+                    "SellAFriend",
+                    "ShadowShadow"
+                ]
+            },
+            {
+                "nombre": "Eve",
+                "img": "Eve_ArtVocaloid.jpg",
+                "paginaCanciones": "cancionesEve",
+                "carpetaDeCanciones": "cancionesdeeve",
+                "canciones": [
+                    "Insomnia",
+                    "GhostAvenue",
+                    "TokyoGhetto"
+                ]
+            },
+            {
+                "nombre": "PinocchioP",
+                "img": "PinocchioP_ArtVocaloid.webp",
+                "paginaCanciones": "cancionesPinocchioP",
+                "carpetaDeCanciones": "cancionesdepinocchiop",
+                "canciones": [
+                    "God-ish",
+                    "LoveAttribute",
+                    "ReincarnationApple"
+                ]
+            },
+            {
+                "nombre": "Inabakumori",
+                "img": "Inabakumori_ArtVocaloid.webp",
+                "paginaCanciones": "cancionesInabakumori",
+                "carpetaDeCanciones": "cancionesdeinabakumori",
+                "canciones": [
+                    "LagTrain",
+                    "LostUmbrella",
+                    "RelayOuter"
+                ]
+            },
+            {
+                "nombre": "ABM",
+                "img": "ABM_ArtVocaloid.jpg",
+                "paginaCanciones": "cancionesABM",
+                "carpetaDeCanciones": "cancionesdeabm",
+                "canciones": [
+                    "Yararara",
+                    "Signaling",
+                    "Mis-TakeRPG"
+                ]
+            },
+            {
+                "nombre": "NAKISO",
+                "img": "NAKISO_ArtVocaloid.webp",
+                "paginaCanciones": "cancionesNAKISO",
+                "carpetaDeCanciones": "cancionesdenakiso",
+                "canciones": [
+                    "RetryNow",
+                    "BAKENOHANA",
+                    "MINAGOROSHI"
+                ]
+            },
+            {
+                "nombre": "Kanaria",
+                "img": "Kanaria_ArtVocaloid.jpg",
+                "paginaCanciones": "cancionesKanaria",
+                "carpetaDeCanciones": "cancionesdekanaria",
+                "canciones": [
+                    "BRAIN",
+                    "CartoonGirl",
+                    "Yoidoreshirazu"
+                ]
+            },
+            {
+                "nombre": "Kairikibear",
+                "img": "Kairikibear_ArtVocaloid.jpg",
+                "paginaCanciones": "cancionesKairikibear",
+                "carpetaDeCanciones": "cancionesdekairikibear",
+                "canciones": [
+                    "Venom",
+                    "Bug",
+                    "DARLINGDANCE"
+                ]
+            },
+            {
+                "nombre": "Jon-Yakitori",
+                "img": "jon-Yakitori_ArtVocaloid.jpg",
+                "paginaCanciones": "cancionesJon-Yakitory",
+                "carpetaDeCanciones": "cancionesdeJon-Yakitory",
+                "canciones": [
+                    "KontonBoogie",
+                    "AntiSystems",
+                    "YamadaPerfect"
+                ]
+            }
+        ]
     },
     {
-        "nombre": "Rosé",
-        "canciones": ["Flojera"]
-    },
-    {
-        "nombre": "Something's off with my Vocaloid",
-        "canciones": ["Exorsist"]
-    },
-    {
-        "nombre": "Teniwoha",
-        "canciones": ["Samsa"]
-    },
-    {
-        "nombre": "Shaito",
-        "canciones": ["I want to be a saint"]
-    },
-    {
-        "nombre": "Pinnata",
-        "canciones": ["I'm talking to you! / Anta ni itten no!"]
-    },
-    {
-        "nombre": "Tokyo Manaka",
-        "canciones": ["Doomer"]
-    },
-    {
-        "nombre": "Hiiragi Magnetite",
-        "canciones": ["Tetoris"]
-    },
-    {
-        "nombre": "Amala",
-        "canciones": ["Baumkuchen_EndCredits"]
-    },
-    {
-        "nombre": "TAK",
-        "canciones": ["PPPP"]
+        "enCanciones": [
+            {
+                "nombre": "VnaneP",
+                "img": "VNaneP_ArtVocaloid.jpg",
+                "paginaCanciones": "",
+                "carpetaDeCanciones": "",
+                "canciones": [
+                    "NO CONTROL"
+                ]
+            },
+            {
+                "nombre": "Rosé",
+                "img": "rosewithaccent_ArtVocaloid.jpg",
+                "paginaCanciones": "",
+                "carpetaDeCanciones": "",
+                "canciones": [
+                    "Flojera"
+                ]
+            },
+            {
+                "nombre": "Something's off with my Vocaloid",
+                "img": "Somethings_off_with_my_Vocaloid_ArtVocaloid.jpg",
+                "paginaCanciones": "",
+                "carpetaDeCanciones": "",
+                "canciones": [
+                    "Exorsist"
+                ]
+            },
+            {
+                "nombre": "Teniwoha",
+                "img": "Teniwoha_ArtVocaloid.webp",
+                "paginaCanciones": "",
+                "carpetaDeCanciones": "",
+                "canciones": [
+                    "Samsa"
+                ]
+            },
+            {
+                "nombre": "Shaito",
+                "img": "Shaito_ArtVocaloid.jpg",
+                "paginaCanciones": "",
+                "carpetaDeCanciones": "",
+                "canciones": [
+                    "I want to be a saint"
+                ]
+            },
+            {
+                "nombre": "Piinata",
+                "img": "Piinata_ArtVocaloid.jpg",
+                "paginaCanciones": "",
+                "carpetaDeCanciones": "",
+                "canciones": [
+                    "I'm talking to you! / Anta ni itten no!"
+                ]
+            },
+            {
+                "nombre": "Tokyo Manaka",
+                "img": "Tokyo_Manaka_ArtVocaloid.jpg",
+                "paginaCanciones": "",
+                "carpetaDeCanciones": "",
+                "canciones": [
+                    "Doomer"
+                ]
+            },
+            {
+                "nombre": "Hiiragi Magnetite",
+                "img": "Hiiragi_Magnetite_ArtVocaloid.jpg",
+                "paginaCanciones": "",
+                "carpetaDeCanciones": "",
+                "canciones": [
+                    "Tetoris"
+                ]
+            },
+            {
+                "nombre": "Amala",
+                "img": "Amala_ArtVcocaloid.jpg",
+                "paginaCanciones": "",
+                "carpetaDeCanciones": "",
+                "canciones": [
+                    "Baumkuchen_EndCredits"
+                ]
+            },
+            {
+                "nombre": "TAK",
+                "img": "TAK_ArtVocaloid.webp",
+                "paginaCanciones": "",
+                "carpetaDeCanciones": "",
+                "canciones": [
+                    "PPPP"
+                ]
+            }
+        ]
     }
 ]

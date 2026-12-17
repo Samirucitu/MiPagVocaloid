@@ -1,6 +1,17 @@
 import './tailwindcss.css';
-import artistas from './artistas.json'
-import personajes from './personajes.json'
+import artistasJSON from './artistas.json'
+import personajesJSON from './personajes.json'
+
+
+interface ARTISTA {
+    nombre:string
+    img:string
+    paginaCanciones:string
+    cancionesMaretu:string
+    carpetaDeCanciones:string
+    cancionesdemaretu:string
+    canciones: string[]
+}
 
 //menu desplegable
 const menuDesplegable = document.querySelector("#menuDesplegable") as Element;
@@ -48,6 +59,7 @@ arrowSiguiente?.addEventListener("click", () => {
     cambioArrow(1)
 })
 function cambioArrow(direccion: number) {
+    const artistas = artistasJSON[0]['enArtistas'] as ARTISTA[];
     for (const artista of artistas) {
         const canciones = artista.canciones as string[];
         const cancionActual = canciones.indexOf(pagActual) as number;
@@ -110,7 +122,7 @@ if (document.querySelector(".buscadorFiltro")) {
 
     function addOptsSelect() {
         let categoriasDePersonajes: string[] = [];
-        personajes.forEach((personaje) => {
+        personajesJSON.forEach((personaje) => {
             const categoriaActual = personaje.Categoria;
             if (!categoriasDePersonajes.includes(categoriaActual)) {
                 categoriasDePersonajes.push(categoriaActual);

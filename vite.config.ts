@@ -4,6 +4,7 @@ import { resolve, relative } from 'node:path'
 import { readdirSync } from 'node:fs'
 import handlebars from 'vite-plugin-handlebars';
 import personajes from './src/personajes.json';
+import artistas from './src/artistas.json';
 
 function getHtmlInputs(
     directory: string,
@@ -37,8 +38,21 @@ export default defineConfig({
     base: '/MiPagVocaloid/',
     plugins: [handlebars({
         partialDirectory: resolve(import.meta.dirname, 'partials'),
-        context: { personaje: personajes, },
-        helpers: { eq: (a: unknown, b: unknown) => a === b, },
+        context: {
+            personaje: personajes, 
+            artista: artistas[0]["enArtistas"],
+        },
+        helpers: {
+            eq: (a: unknown, b: unknown) => a === b, 
+            getName: (arr:string[], ind:number) => {
+                const nombre:string = arr[ind];
+                return nombre;
+            },
+            getLink: (arr: string[], ind: number) => {
+                const link: string = arr[ind].split(" ").join("");
+                return link;
+            }
+        },
     }), tailwindcss()],
     build: {
         rollupOptions: {
