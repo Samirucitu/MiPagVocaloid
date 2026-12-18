@@ -154,7 +154,12 @@
                 "paginaCanciones": "",
                 "carpetaDeCanciones": "",
                 "canciones": [
-                    "NO CONTROL"
+                    {
+                        "nombre": "NO CONTROL",
+                        "voces":"Hatsune Miku y Kasane Teto",
+                        "linkVid": "sZqxlvLFXdM?si=6OYm2MMyGgmZc20Q"
+                    }
+                    
                 ]
             },
             {
@@ -163,7 +168,11 @@
                 "paginaCanciones": "",
                 "carpetaDeCanciones": "",
                 "canciones": [
-                    "Flojera"
+                    {
+                        "nombre": "Flojera",
+                        "voces": "Hatsune Miku",
+                        "linkVid": "cbcG7amUxhk?si=H7s8MxKaUY9rT3H5"
+                    }
                 ]
             },
             {
@@ -172,7 +181,11 @@
                 "paginaCanciones": "",
                 "carpetaDeCanciones": "",
                 "canciones": [
-                    "Exorsist"
+                    {
+                        "nombre": "Exorsist",
+                        "voces": "Ui, Hatsune Miku, Gemini",
+                        "linkVid": "TzH5BsJj81Y?si=KHT_v1OPIt2AqAKt"
+                    }
                 ]
             },
             {
@@ -181,7 +194,11 @@
                 "paginaCanciones": "",
                 "carpetaDeCanciones": "",
                 "canciones": [
-                    "Samsa"
+                    {
+                        "nombre": "Samsa",
+                        "voces": "Hatsune Miku",
+                        "linkVid": "q90SFMi8aUg?si=bFqACGtHfuAoLDmz"
+                    }
                 ]
             },
             {
@@ -190,7 +207,11 @@
                 "paginaCanciones": "",
                 "carpetaDeCanciones": "",
                 "canciones": [
-                    "I want to be a saint"
+                    {
+                        "nombre": "I want to be a saint",
+                        "voces": "Kasane Teto",
+                        "linkVid": "hrBjKBPNi1c?si=G2eM7u1dN3CI0cud"
+                    }
                 ]
             },
             {
@@ -199,7 +220,11 @@
                 "paginaCanciones": "",
                 "carpetaDeCanciones": "",
                 "canciones": [
-                    "I'm talking to you! / Anta ni itten no!"
+                    {
+                        "nombre": "I'm talking to you! / Anta ni itten no!",
+                        "voces": "Kasane Teto",
+                        "linkVid": "V4elF7---KQ?si=iUhQp2Au2t3g-fSd"
+                    }
                 ]
             },
             {
@@ -208,7 +233,11 @@
                 "paginaCanciones": "",
                 "carpetaDeCanciones": "",
                 "canciones": [
-                    "Doomer"
+                    {
+                        "nombre": "Doomer",
+                        "voces": "Kasane Teto",
+                        "linkVid": "YcO-MxPf_Vg?si=PWkEzsrjXPL9QQRm"
+                    }
                 ]
             },
             {
@@ -217,7 +246,11 @@
                 "paginaCanciones": "",
                 "carpetaDeCanciones": "",
                 "canciones": [
-                    "Tetoris"
+                    {
+                        "nombre": "Tetoris",
+                        "voces": "Kasane Teto",
+                        "linkVid": "Soy4jGPHr3g?si=2kvvZ5pKx3xsSqFq"
+                    }
                 ]
             },
             {
@@ -226,7 +259,11 @@
                 "paginaCanciones": "",
                 "carpetaDeCanciones": "",
                 "canciones": [
-                    "Baumkuchen_EndCredits"
+                    {
+                        "nombre": "Baumkuchen_EndCredits",
+                        "voces": "Kasane Teto, Hatsune Miku, Akita Neru",
+                        "linkVid": "Dz5rALpx06M?si=ZjmuI_fcBBlmGkTg"
+                    }
                 ]
             },
             {
@@ -235,7 +272,11 @@
                 "paginaCanciones": "",
                 "carpetaDeCanciones": "",
                 "canciones": [
-                    "PPPP"
+                    {
+                        "nombre": "PPPP",
+                        "voces": "Hatsune Miku, Kasane Teto",
+                        "linkVid": "8Cm-7oCq9HA?si=JC3mMcvwunToGM0u"
+                    }
                 ]
             }
         ]

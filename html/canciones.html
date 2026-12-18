@@ -9,66 +9,16 @@
     <main>
         {{>toTopDesktop}}
         <section class="tablaCanciones size-3/4 text-center flex flex-col gap-4">
-            {{>cancionCanciones
-                nameCancion="NO CONTROL"
-                nameArtista="VnaneP"
-                voces="Hatsune Miku y Kasane Teto"
-                linkKey="sZqxlvLFXdM?si=6OYm2MMyGgmZc20Q"
-            }}
-            {{>cancionCanciones
-                nameCancion="Flojera"
-                nameArtista="Rosé"
-                voces="Hatsune Miku"
-                linkKey="cbcG7amUxhk?si=H7s8MxKaUY9rT3H5"
-            }}
-            {{>cancionCanciones
-                nameCancion="Exorsist"
-                nameArtista="Something's off with my Vocaloid"
-                voces="Ui, Hatsune Miku, Gemini"
-                linkKey="TzH5BsJj81Y?si=KHT_v1OPIt2AqAKt"
-            }}
-            {{>cancionCanciones
-                nameCancion="Samsa"
-                nameArtista="Teniwoha"
-                voces="Hatsune Miku"
-                linkKey="q90SFMi8aUg?si=bFqACGtHfuAoLDmz"
-            }}
-            {{>cancionCanciones
-                nameCancion="I want to be a saint"
-                nameArtista="Shaito"
-                voces="Kasane Teto"
-                linkKey="hrBjKBPNi1c?si=G2eM7u1dN3CI0cud"
-            }}
-            {{>cancionCanciones
-                nameCancion="I'm talking to you! / Anta ni itten no!"
-                nameArtista="Pinnata"
-                voces="Kasane Teto"
-                linkKey="V4elF7---KQ?si=iUhQp2Au2t3g-fSd"
-            }}
-            {{>cancionCanciones
-                nameCancion="Doomer"
-                nameArtista="Tokyo Manaka"
-                voces="Kasane Teto"
-                linkKey="YcO-MxPf_Vg?si=PWkEzsrjXPL9QQRm"
-            }}
-            {{>cancionCanciones
-                nameCancion="Tetoris"
-                nameArtista="Hiiragi Magnetite"
-                voces="Kasane Teto"
-                linkKey="Soy4jGPHr3g?si=2kvvZ5pKx3xsSqFq"
-            }}
-            {{>cancionCanciones
-                nameCancion="Baumkuchen_EndCredits"
-                nameArtista="Amala"
-                voces="Kasane Teto, Hatsune Miku, Akita Neru"
-                linkKey="Dz5rALpx06M?si=ZjmuI_fcBBlmGkTg"
-            }}
-            {{>cancionCanciones
-                nameCancion="PPPP"
-                nameArtista="TAK"
-                voces="Hatsune Miku, Kasane Teto"
-                linkKey="8Cm-7oCq9HA?si=JC3mMcvwunToGM0u"
-            }}
+            {{#each artista2}}
+                {{#each canciones}}
+                    {{>cancionCanciones
+                        nameCancion=nombre
+                        nameArtista=../nombre
+                        voces=voces
+                        linkKey=linkVid
+                    }}
+                {{/each}}
+            {{/each}}
         </section>
         {{>toTopMovil}}
     </main>

@@ -41,6 +41,8 @@ export default defineConfig({
         context: {
             personaje: personajes, 
             artista: artistas[0]["enArtistas"],
+            artista2: artistas[1]["enCanciones"],
+            canciones: artistas[1]["enCanciones"]![0]["canciones"],
         },
         helpers: {
             eq: (a: unknown, b: unknown) => a === b, 
