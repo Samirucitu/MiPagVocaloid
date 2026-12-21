@@ -1,13 +1,22 @@
-<section class="tablas w-11/12">
-    <article class="justify-items-center gap-4">
-        <h1 title="Nombre de la canción" class="text-3xl">{{nombreCancion}}</h1>
+{{#if @first}}
+    <article class="w-11/12">
+        <div class="text-center justify-items-center">
+            <h1 class="text-2xl">
+                Algunas canciones de {{nombreArtista}} que me gustan:
+            </h1>
+        </div>
+    </article>
+{{/if}}
+<article id="{{idCancion}}" class="tablas w-11/12 pb-8">
+    <div class="justify-items-center gap-4">
+        <h1 title="Nombre de la canción" class="text-3xl font-extrabold">{{nombreCancion}}</h1>
         <p title="Voces" class="text-xl">{{voces}}</p>
         <div class="MVdeCancion w-full mt-4">
             <iframe class="m-auto aspect-video max-w-xl"
-                src="{{MV}}" title="YouTube video player"
+                src="https://www.youtube.com/embed/{{MV}}" title="YouTube video player"
                 frameborder="0"
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                 referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
         </div>
-    </article>
-</section>
+    </div>
+</article>
