@@ -1,17 +1,6 @@
 import './tailwindcss.css';
-import artistasJSON from './artistas.json'
 import personajesJSON from './personajes.json'
 
-
-interface ARTISTA {
-    nombre:string
-    img:string
-    paginaCanciones:string
-    cancionesMaretu:string
-    carpetaDeCanciones:string
-    cancionesdemaretu:string
-    canciones: string[]
-}
 
 //menu desplegable
 const menuDesplegable = document.querySelector("#menuDesplegable") as Element;
@@ -19,9 +8,6 @@ const aparecemenudesplegable = document.querySelector("#barranav") as Element;
 menuDesplegable?.addEventListener("click", () => {
     aparecemenudesplegable.classList.toggle("barranav");
 })
-
-//pagina actual
-const pagActual = window.location.pathname.split("/").pop() as string;
 
 //indice
 const indice = document.querySelector(".indice");
@@ -47,28 +33,6 @@ if (bannerGeneral) {
         e.preventDefault();
         modalBanner.classList.remove("bannerCompletoAbierto");
     });
-}
-
-//flechasNavArtist en canciones de artistas
-const arrowAnterior: Element = document.querySelector(".anterior") as Element;
-const arrowSiguiente: Element = document.querySelector(".siguiente") as Element;
-arrowAnterior?.addEventListener("click", () => {
-    cambioArrow(-1)
-})
-arrowSiguiente?.addEventListener("click", () => {
-    cambioArrow(1)
-})
-function cambioArrow(direccion: number) {
-    const artistas = artistasJSON[0]['enArtistas'] as ARTISTA[];
-    for (const artista of artistas) {
-        const canciones = artista.canciones as string[];
-        const cancionActual = canciones.indexOf(pagActual) as number;
-        if (cancionActual !== -1) {
-            const cambiaCancion: number = (cancionActual + direccion + canciones.length) % canciones.length;
-            location.href = canciones[cambiaCancion] as string;
-            break
-        }
-    }
 }
 
 //carrusel de index
@@ -196,7 +160,7 @@ if (document.querySelector(".buscadorFiltro")) {
     })
 }
 
-//carrusel automatico
+//mini carrusel automatico
 if (document.querySelector(".carruselAutomatico")) {
     const imgs = document.querySelectorAll<HTMLImageElement>(".celdaPersonaje>picture>img");
     const ulCarruselPersonajes = document.querySelector(".carruselPersonajes>ul") as HTMLElement;

@@ -7,9 +7,21 @@
                 "paginaCanciones": "cancionesMaretu",
                 "carpetaDeCanciones": "cancionesdemaretu",
                 "canciones": [
-                    "Mind Brand",
-                    "Aishiteitanoni",
-                    "SIU"
+                    {
+                        "nombre": "Mind Brand",
+                        "voces": "Hatsune Miku",
+                        "linkKey": "NIABFcVB3Is?si=I14aIQzon9r5B9G_"
+                    },
+                    {
+                        "nombre": "Aishiteitanoni",
+                        "voces": "Hatsune Miku",
+                        "linkKey": "R_g0M5Zmqhg?si=s_x8BynI4K-qDIrg"
+                    },
+                    {
+                        "nombre": "SIU",
+                        "voces": "Hatsune Miku",
+                        "linkKey": "LCOItseOsFE?si=VgOd1Z3ANBQZCfeh"
+                    }
                 ]
             },
             {
@@ -18,9 +30,21 @@
                 "paginaCanciones": "cancionesdeco",
                 "carpetaDeCanciones": "cancionesdedeco27",
                 "canciones": [
-                    "GhostRule",
-                    "TheVampire",
-                    "Monitoring"
+                    {
+                        "nombre": "Ghost Rule",
+                        "voces": "Hatsune Miku",
+                        "linkKey": "KushW6zvazM?si=DBX_J62_tCdWcr4L"
+                    },
+                    {
+                        "nombre": "The Vampire",
+                        "voces": "Hatsune Miku",
+                        "linkKey": "e1xCOsgWG0M?si=XEiu_IRU3sSbBHz3"
+                    },
+                    {
+                        "nombre": "Monitoring",
+                        "voces": "Hatsune Miku",
+                        "linkKey": "kbNdx0yqbZE?si=fO5V45C3BEc7Ur44"
+                    }
                 ]
             },
             {
@@ -29,9 +53,21 @@
                 "paginaCanciones": "cancioneshachi",
                 "carpetaDeCanciones": "cancionesdehachi",
                 "canciones": [
-                    "Matryoshka",
-                    "WardRoom305",
-                    "MrsPumpkinsComicaldream"
+                    {
+                        "nombre": "Matryoshka",
+                        "voces": "Hatsune Miku y Megpoid Gumi",
+                        "linkKey": "HOz-9FzIDf0?si=dU1nX51ARttKJiVE"
+                    },
+                    {
+                        "nombre": "Ward Room 305",
+                        "voces": "Hatsune Miku",
+                        "linkKey": "YU44I_5d_hM?si=QlAjvNVHbkrfeFee"
+                    },
+                    {
+                        "nombre": "Mrs. Pumpkin's Comical Dream",
+                        "voces": "Hatsune Miku",
+                        "linkKey": "_xs6LjWf3sM?si=yZGG3THtL5J5L9oS"
+                    }
                 ]
             },
             {
@@ -40,9 +76,21 @@
                 "paginaCanciones": "cancionesKikuo",
                 "carpetaDeCanciones": "cancionesdekikuo",
                 "canciones": [
-                    "shikabanenoodori",
-                    "aishiteaishiteaishite",
-                    "pokkankaraa"
+                    {
+                        "nombre": "Shikabane No Odori",
+                        "voces": "Hatsune Miku",
+                        "linkKey": "LHYiwXI7YEs?si=C68tglOW-4i2gb0_"
+                    },
+                    {
+                        "nombre": "Aishite Aishite Aishite",
+                        "voces": "Hatsune Miku",
+                        "linkKey": "NTrm_idbhUk?si=crHQsX1vZZWOoTnG"
+                    },
+                    {
+                        "nombre": "Pokkan Karaa",
+                        "voces": "Hatsune Miku",
+                        "linkKey": "RWj1BV3oDR8?si=LYLKCPiuil_SlW3U"
+                    }
                 ]
             },
             {
@@ -51,9 +99,21 @@
                 "paginaCanciones": "cancionesAzari",
                 "carpetaDeCanciones": "cancionesdeazari",
                 "canciones": [
-                    "DNA",
-                    "SellAFriend",
-                    "ShadowShadow"
+                    {
+                        "nombre": "D/N/A",
+                        "voces": "Kasane Teto, Flower",
+                        "linkKey": "j9RGt9Z_UeE?si=qW5b7o23nBVSLQXc"
+                    },
+                    {
+                        "nombre": "Sell A Friend",
+                        "voces": "Kasane Teto",
+                        "linkKey": "yJ1hNjuAKtM?si=i48yxWmQaOCO4rCj"
+                    },
+                    {
+                        "nombre": "Shadow Shadow",
+                        "voces": "Flower",
+                        "linkKey": "2ZoIHGC-xZU?si=ptnFJtwTNsWNdUJI"
+                    }
                 ]
             },
             {
@@ -62,9 +122,21 @@
                 "paginaCanciones": "cancionesEve",
                 "carpetaDeCanciones": "cancionesdeeve",
                 "canciones": [
-                    "Insomnia",
-                    "GhostAvenue",
-                    "TokyoGhetto"
+                    {
+                        "nombre": "Nansensubungaku",
+                        "voces": "",
+                        "linkKey": "cMXZIsVKqjc?si=DM7dHEv490-_dhIW"
+                    },
+                    {
+                        "nombre": "Dramaturgy",
+                        "voces": "Hatsune Miku",
+                        "linkKey": "sHO-cVXWWY0?si=5pz5VgryeOAvHcuZ"
+                    },
+                    {
+                        "nombre": "Tokyo Ghetto",
+                        "voces": "Hatsune Miku",
+                        "linkKey": "wFFRAPFHTF0?si=q7L8JCdPXfak35am"
+                    }
                 ]
             },
             {
@@ -73,9 +145,21 @@
                 "paginaCanciones": "cancionesPinocchioP",
                 "carpetaDeCanciones": "cancionesdepinocchiop",
                 "canciones": [
-                    "God-ish",
-                    "LoveAttribute",
-                    "ReincarnationApple"
+                    {
+                        "nombre": "God-ish",
+                        "voces": "Hatsune Miku", 
+                        "linkKey": "EHBFKhLUVig?si=QHM3WjyZEhb0k2LF"
+                    },
+                    {
+                        "nombre": "Love Attribute",
+                        "voces": "Hatsune Miku", 
+                        "linkKey": "Xx1TnVObQ0k?si=weRXVOc_VK-zqLkv"
+                    },
+                    {
+                        "nombre": "Reincarnation Apple",
+                        "voces": "Hatsune Miku", 
+                        "linkKey": "LYWP8HtgeLQ?si=99_JnWBQ7n9mtbu6"
+                    }
                 ]
             },
             {
@@ -84,9 +168,21 @@
                 "paginaCanciones": "cancionesInabakumori",
                 "carpetaDeCanciones": "cancionesdeinabakumori",
                 "canciones": [
-                    "LagTrain",
-                    "LostUmbrella",
-                    "RelayOuter"
+                    {
+                        "nombre": "LagTrain",
+                        "voces": "Kaai Yuki",
+                        "linkKey": "UnIhRpIT7nc?si=lZredwKc0pSDtYRI"
+                    },
+                    {
+                        "nombre": "Lost Umbrella",
+                        "voces": "Kaai Yuki",
+                        "linkKey": "DeKLpgzh-qQ?si=D6r2CaFNuvgO2SYK"
+                    },
+                    {
+                        "nombre": "Relay Outer",
+                        "voces": "Kaai Yuki",
+                        "linkKey": "b56xjtP6Qac?si=6aQ3e-BPJRBLpFYy"
+                    }
                 ]
             },
             {
@@ -95,9 +191,21 @@
                 "paginaCanciones": "cancionesABM",
                 "carpetaDeCanciones": "cancionesdeabm",
                 "canciones": [
-                    "Yararara",
-                    "Signaling",
-                    "Mis-TakeRPG"
+                    {
+                        "nombre": "Yararara",
+                        "voces": "Kasane Teto",
+                        "linkKey": "T24rF_x0TmQ?si=FYZFjA4-4c85HF7Z"
+                    },
+                    {
+                        "nombre": "Signaling",
+                        "voces": "Kasane Teto, Hatsune Miku",
+                        "linkKey": "PqpCRSOUuIE?si=Vy9qIe78yIIvIRkJ"
+                    },
+                    {
+                        "nombre": "Mis-TakeRPG",
+                        "voces": "Kasane Teto, Hatsune Miku, Mai SV2",
+                        "linkKey": "rqG7tQeW06o?si=SOGto_MBXRgahvXg"
+                    }
                 ]
             },
             {
@@ -106,9 +214,21 @@
                 "paginaCanciones": "cancionesNAKISO",
                 "carpetaDeCanciones": "cancionesdenakiso",
                 "canciones": [
-                    "RetryNow",
-                    "BAKENOHANA",
-                    "MINAGOROSHI"
+                    {
+                        "nombre": "Retry Now",
+                        "voces": "Hatsune Miku",
+                        "linkKey": "3iUgKH8c7p4?si=ck5oHnopF845yqbl"
+                    },
+                    {
+                        "nombre": "BAKENOHANA",
+                        "voces": "Hatsune Miku",
+                        "linkKey": "jaSJ4t2ITW8?si=Y50tNqFVxgIA8Pf2"
+                    },
+                    {
+                        "nombre": "MINAGOROSHI",
+                        "voces": "Kaai Yuki",
+                        "linkKey": "FHqNfBnObiY?si=rsSfFZaJMqNrdBYQ"
+                    }
                 ]
             },
             {
@@ -117,9 +237,21 @@
                 "paginaCanciones": "cancionesKanaria",
                 "carpetaDeCanciones": "cancionesdekanaria",
                 "canciones": [
-                    "BRAIN",
-                    "CartoonGirl",
-                    "Yoidoreshirazu"
+                    {
+                        "nombre": "Envy Baby",
+                        "voces": "Megpoid Gumi",
+                        "linkKey": "dgS6HvEohsw?si=Hf_xXM_YnQrcazNp"
+                    },
+                    {
+                        "nombre": "CartoonGirl",
+                        "voces": "Megpoid Gumi",
+                        "linkKey": "BY7CnLX5Mk0?si=04uZ9sni4RS8Oz2W"
+                    },
+                    {
+                        "nombre": "Yoidoreshirazu",
+                        "voces": "Megpoid Gumi",
+                        "linkKey": "vB8sxY_PJ_w?si=AzpyS458Dph1mtqd"
+                    }
                 ]
             },
             {
@@ -128,20 +260,44 @@
                 "paginaCanciones": "cancionesKairikibear",
                 "carpetaDeCanciones": "cancionesdekairikibear",
                 "canciones": [
-                    "Venom",
-                    "Bug",
-                    "DARLINGDANCE"
+                    {
+                        "nombre": "Venom",
+                        "voces": "Flower",
+                        "linkKey": "oRJBwaZ59fQ?si=kzip5nj4yLuQWQi3"
+                    },
+                    {
+                        "nombre": "Bug",
+                        "voces": "Hatsune Miku",
+                        "linkKey": "FkO8ub83wss?si=yNM9WFgqT81uJ1Yz"
+                    },
+                    {
+                        "nombre": "DARLING DANCE",
+                        "voces": "Hatsune Miku",
+                        "linkKey": "Rkrm5foi188?si=-l5ABg23ZCuE15Aa"
+                    }
                 ]
             },
             {
-                "nombre": "Jon-Yakitori",
+                "nombre": "Jon-Yakitory",
                 "img": "jon-Yakitori_ArtVocaloid.jpg",
                 "paginaCanciones": "cancionesJon-Yakitory",
                 "carpetaDeCanciones": "cancionesdeJon-Yakitory",
                 "canciones": [
-                    "KontonBoogie",
-                    "AntiSystems",
-                    "YamadaPerfect"
+                    {
+                        "nombre": "Konton Boogie",
+                        "voces": "Hatsune Miku",
+                        "linkKey": "1Swg-aBO9eY?si=lDJNKRuDQVSUghIs"
+                    },
+                    {
+                        "nombre": "AntiSystem's",
+                        "voces": "Hatsune Miku",
+                        "linkKey": "e-i2_WHxUBg?si=As6D96fH0hz-wvCk"
+                    },
+                    {
+                        "nombre": "Yamada Perfect",
+                        "voces": "Hatsune Miku",
+                        "linkKey": "zGMftuCqLhk?si=gJe8NI1oW7AvCdpP"
+                    }
                 ]
             }
         ]
@@ -156,10 +312,9 @@
                 "canciones": [
                     {
                         "nombre": "NO CONTROL",
-                        "voces":"Hatsune Miku y Kasane Teto",
-                        "linkVid": "sZqxlvLFXdM?si=6OYm2MMyGgmZc20Q"
+                        "voces": "Hatsune Miku y Kasane Teto",
+                        "linkKey": "sZqxlvLFXdM?si=6OYm2MMyGgmZc20Q"
                     }
-                    
                 ]
             },
             {
@@ -171,7 +326,7 @@
                     {
                         "nombre": "Flojera",
                         "voces": "Hatsune Miku",
-                        "linkVid": "cbcG7amUxhk?si=H7s8MxKaUY9rT3H5"
+                        "linkKey": "cbcG7amUxhk?si=H7s8MxKaUY9rT3H5"
                     }
                 ]
             },
@@ -184,7 +339,7 @@
                     {
                         "nombre": "Exorsist",
                         "voces": "Ui, Hatsune Miku, Gemini",
-                        "linkVid": "TzH5BsJj81Y?si=KHT_v1OPIt2AqAKt"
+                        "linkKey": "TzH5BsJj81Y?si=KHT_v1OPIt2AqAKt"
                     }
                 ]
             },
@@ -197,7 +352,7 @@
                     {
                         "nombre": "Samsa",
                         "voces": "Hatsune Miku",
-                        "linkVid": "q90SFMi8aUg?si=bFqACGtHfuAoLDmz"
+                        "linkKey": "q90SFMi8aUg?si=bFqACGtHfuAoLDmz"
                     }
                 ]
             },
@@ -210,7 +365,7 @@
                     {
                         "nombre": "I want to be a saint",
                         "voces": "Kasane Teto",
-                        "linkVid": "hrBjKBPNi1c?si=G2eM7u1dN3CI0cud"
+                        "linkKey": "hrBjKBPNi1c?si=G2eM7u1dN3CI0cud"
                     }
                 ]
             },
@@ -223,7 +378,7 @@
                     {
                         "nombre": "I'm talking to you! / Anta ni itten no!",
                         "voces": "Kasane Teto",
-                        "linkVid": "V4elF7---KQ?si=iUhQp2Au2t3g-fSd"
+                        "linkKey": "V4elF7---KQ?si=iUhQp2Au2t3g-fSd"
                     }
                 ]
             },
@@ -236,7 +391,7 @@
                     {
                         "nombre": "Doomer",
                         "voces": "Kasane Teto",
-                        "linkVid": "YcO-MxPf_Vg?si=PWkEzsrjXPL9QQRm"
+                        "linkKey": "YcO-MxPf_Vg?si=PWkEzsrjXPL9QQRm"
                     }
                 ]
             },
@@ -249,7 +404,7 @@
                     {
                         "nombre": "Tetoris",
                         "voces": "Kasane Teto",
-                        "linkVid": "Soy4jGPHr3g?si=2kvvZ5pKx3xsSqFq"
+                        "linkKey": "Soy4jGPHr3g?si=2kvvZ5pKx3xsSqFq"
                     }
                 ]
             },
@@ -262,7 +417,7 @@
                     {
                         "nombre": "Baumkuchen_EndCredits",
                         "voces": "Kasane Teto, Hatsune Miku, Akita Neru",
-                        "linkVid": "Dz5rALpx06M?si=ZjmuI_fcBBlmGkTg"
+                        "linkKey": "Dz5rALpx06M?si=ZjmuI_fcBBlmGkTg"
                     }
                 ]
             },
@@ -275,7 +430,7 @@
                     {
                         "nombre": "PPPP",
                         "voces": "Hatsune Miku, Kasane Teto",
-                        "linkVid": "8Cm-7oCq9HA?si=JC3mMcvwunToGM0u"
+                        "linkKey": "8Cm-7oCq9HA?si=JC3mMcvwunToGM0u"
                     }
                 ]
             }

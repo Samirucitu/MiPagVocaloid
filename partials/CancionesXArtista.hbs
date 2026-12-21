@@ -1,0 +1,13 @@
+{{#each artista}}
+    {{#if (eq @index ../indArtist)}}
+        {{#each canciones}}
+            {{>cancionArtista
+                nombreArtista=../nombre
+                idCancion=(getId nombre)
+                nombreCancion=nombre
+                voces=voces
+                MV=linkKey
+            }}
+        {{/each}}
+    {{/if}}
+{{/each}}
