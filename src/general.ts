@@ -35,44 +35,6 @@ if (bannerGeneral) {
     });
 }
 
-//carrusel de index
-if (document.querySelector(".carruselDeTarjetas")) {
-    const arrowLIndex: HTMLDivElement = document.querySelector(".arrowIndexL") as HTMLDivElement;
-    const arrowRIndex: Element = document.querySelector(".arrowIndexR") as HTMLDivElement;
-    const tarjetasDelCarrusel: HTMLDivElement = document.querySelector(".tarjetasDelCarrusel") as HTMLDivElement;
-    const tarjeta: HTMLElement = document.querySelector(".tarjeta") as HTMLElement;
-    const dots: NodeListOf<HTMLDivElement> = document.querySelectorAll(".dot") as NodeListOf<HTMLDivElement>;
-    arrowLIndex?.addEventListener("click", () => {
-        giraCarrusel(-1);
-    })
-    arrowRIndex?.addEventListener("click", () => {
-        giraCarrusel(1);
-    })
-
-    function giraCarrusel(direccion: number) {
-        const maxWCarrusel = tarjetasDelCarrusel.scrollWidth - tarjeta.scrollWidth;
-        const anchoTarjeta: number = tarjeta.clientWidth;
-        let cambioDeTarjeta = tarjetasDelCarrusel.scrollLeft + direccion * anchoTarjeta;
-
-        if (cambioDeTarjeta > maxWCarrusel + 5) cambioDeTarjeta = 0;
-        if (cambioDeTarjeta < -5) cambioDeTarjeta = maxWCarrusel;
-
-        tarjetasDelCarrusel.scrollTo({ left: cambioDeTarjeta, behavior: "smooth" });
-    }
-
-    function actualizarDots() {
-        const anchoTarjeta: number = tarjeta.clientWidth;
-        const dotActivo = Math.round(tarjetasDelCarrusel.scrollLeft / anchoTarjeta);
-
-        dots.forEach((dot, i) => {
-            dot.classList.toggle("activa", i === dotActivo);
-        });
-    }
-
-    tarjetasDelCarrusel?.addEventListener("scroll", actualizarDots, { passive: true });
-    actualizarDots();
-}
-
 //filtrado de personajes
 if (document.querySelector(".buscadorFiltro")) {
     const sintetizadorDeVoz = document.querySelector("#sintetizadorDeVoz") as HTMLSelectElement;
@@ -162,27 +124,51 @@ if (document.querySelector(".buscadorFiltro")) {
 
 //mini carrusel automatico
 if (document.querySelector(".carruselAutomatico")) {
-    const imgs = document.querySelectorAll<HTMLImageElement>(".celdaPersonaje>picture>img");
+    const carruselEnIndex = document.querySelector(".carruselAutomatico.index");
     const ulCarruselPersonajes = document.querySelector(".carruselPersonajes>ul") as HTMLElement;
-    const ulCarruselPersonajes2 = document.querySelector(".carruselPersonajes>.s2nd")
+    const ulCarruselPersonajes2 = document.querySelector(".carruselPersonajes>.s2nd") as HTMLElement;
     function addImgs(ul?: number) {
         function addImg(sec2?: boolean) {
-            imgs.forEach((img) => {
-                const idDePersonaje = img.parentElement?.parentElement?.id;
+            personajesJSON.forEach((personaje) => {
+                const linkImgPersonaje = personaje.Img as string;
+                const idDePersonaje = personaje.Id as string;
+                const NombreDePersonaje = personaje.Nombre as string;
+                const linkDePersonaje = personaje.Link as string;
+                const contDeLi = document.createElement("div") as HTMLDivElement;
                 const liDeImg = document.createElement("li") as HTMLLIElement;
-                const linkimg = img.src.split("/").pop();
                 const imgPersonaje = document.createElement("img") as HTMLImageElement;
-                const enlaceAId = document.createElement("a");
-                enlaceAId.href = `#${idDePersonaje}`;
-                liDeImg.classList.add("relative")
-                enlaceAId.classList.add("inset-0", "absolute");
-                imgPersonaje.src = `/MiPagVocaloid/img/${linkimg}`;
-                liDeImg.appendChild(imgPersonaje)
-                liDeImg.appendChild(enlaceAId)
-                if (sec2 === true) {
-                    ulCarruselPersonajes2?.appendChild(liDeImg)
+                const enlaceAId = document.createElement("a") as HTMLAnchorElement;
+                const nombreDeImg = document.createElement("h3") as HTMLHeadingElement;
+                if (carruselEnIndex) {
+                    contDeLi.classList.add("hover:scale-150")
+                    liDeImg.classList.add("hover:border-4", "hover:border-green-300/60", "hover:drop-shadow-2xl", "hover:drop-shadow-green-800", "rounded-full", "bg-black", "overflow-hidden", "duration-250", "transition-transform");
+                    nombreDeImg.textContent = NombreDePersonaje;
+                    nombreDeImg.classList.add("size-max", "absolute", "-bottom-6")
+                    enlaceAId.href = `/MiPagVocaloid/html/personajes/${NombreDePersonaje}/${linkDePersonaje}.html`;
+                    contDeLi.appendChild(nombreDeImg)
                 } else {
-                    ulCarruselPersonajes.appendChild(liDeImg)
+                    enlaceAId.href = `#${idDePersonaje}`;
+                }
+                contDeLi.classList.add("aspect-square", "ml-4", "flex", "flex-col", "items-center")
+                liDeImg.classList.add("relative", "flex", "justify-center", "size-full");
+                enlaceAId.classList.add("inset-0", "absolute");
+                imgPersonaje.classList.add("h-fit", "object-cover", "object-center");
+                imgPersonaje.src = `/MiPagVocaloid/img/${linkImgPersonaje}`;
+                liDeImg.appendChild(enlaceAId);
+                liDeImg.appendChild(imgPersonaje);
+                contDeLi.prepend(liDeImg)
+                if (sec2 === true) {
+                    if (carruselEnIndex) {
+                        ulCarruselPersonajes2?.appendChild(contDeLi);
+                    } else {
+                        ulCarruselPersonajes2?.appendChild(liDeImg);
+                    }
+                } else {
+                    if (carruselEnIndex) {
+                        ulCarruselPersonajes.appendChild(contDeLi);
+                    } else {
+                        ulCarruselPersonajes.appendChild(liDeImg);
+                    }
                 }
             })
         }
@@ -194,4 +180,29 @@ if (document.querySelector(".carruselAutomatico")) {
     }
     addImgs();
     addImgs(0)
+}
+
+//Hero
+if (document.querySelector(".Hero")) {
+    const hero = document.querySelector(".Hero") as HTMLElement;
+    const contLucesVertical = hero.querySelector(".contLucesVerticales") as HTMLElement;
+    const wContLucesVerticales = contLucesVertical.clientWidth - 32;
+    const wLuzVertical = 48;
+    const cantLucesVerticales = Math.floor(wContLucesVerticales / wLuzVertical);
+    //luces verticales
+    for (let i = 0; i < cantLucesVerticales; i++) {
+        function addLucesitasVerticales() {
+            const luzVertical = document.createElement("div") as HTMLDivElement;
+            contLucesVertical.appendChild(luzVertical);
+        }
+        addLucesitasVerticales()
+    }
+    function lucesVerticalesOn() {
+        const lucesVerticales = contLucesVertical.querySelectorAll<HTMLDivElement>("div");
+        for (let i = 0; i < lucesVerticales.length; i++) {
+            const luz = lucesVerticales[i];
+            luz.classList.add(`cambioAltura${i < 5 ? i : i % 5}`, `delay-${i * 5}`);
+        }
+    }
+    document.addEventListener("DOMContentLoaded", lucesVerticalesOn)
 }

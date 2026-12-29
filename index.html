@@ -16,78 +16,139 @@
 <body>
     {{>header}}
     <main>
-        <section class="carruselDeTarjetas w-full h-max max-w-full relative">
-            <div class="botonesArrows absolute inset-0 flex items-center justify-between mx-4">
-                <button
-                    class="arrowIndexL size-12 rounded-full bg-slate-900/80 hover:bg-cyan-500/20 border border-cyan-400/30 text-cyan-300 cursor-pointer z-10">
-                    <svg class="size-12" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" stroke="currentColor"
-                        stroke-width="2">
-                        <polyline points="15 18 9 12 15 6" fill="none" />
+        <section class="Hero relative w-full group">
+            <article class="contLucesVerticales w-full h-32 absolute grid gap-2 px-4 [&>div]:bg-linear-to-b [&>div]:from-green-500 opacity-25 [&>div]:duration-500 [&>div]:transition-height -z-10">
+            </article>
+            <article class="contLucesTriangulares absolute size-full grid grid-cols-4 overflow-x-hidden -z-10">
+                <div class="luzTriangle0 flex justify-center">
+                    <svg viewBox="0 0 100 200" preserveAspectRatio="none"
+                        class="size-full origin-top -z-10 opacity-40 max-md:-translate-y-32 -translate-y-64 ">
+                        <defs>
+                            <linearGradient id="luz-cyan" x1="0%" y1="0%" x2="0%" y2="100%">
+                                <stop offset="0%" stop-color="cyan" stop-opacity="0.75" />
+                                <stop offset="100%" stop-color="cyan" stop-opacity="0" />
+                            </linearGradient>
+                        </defs>
+                        <polygon points="50,0 0,200 100,200" fill="url(#luz-cyan)" />
                     </svg>
-                </button>
-                <button
-                    class="arrowIndexR size-12 rounded-full bg-slate-900/80 hover:bg-cyan-500/20 border border-cyan-400/30 text-cyan-300 cursor-pointer z-10">
-                    <svg class="size-12" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" stroke="currentColor"
-                        stroke-width="2">
-                        <polyline points="9 18 15 12 9 6" fill="none" />
+                </div>
+                <div class="luzTriangle1 flex justify-center">
+                    <svg viewBox="0 0 100 200" preserveAspectRatio="none"
+                        class="size-full origin-top -z-10 opacity-40 max-md:-translate-y-32 -translate-y-64 delay-25">
+                        <defs>
+                            <linearGradient id="luz-pink" x1="0%" y1="0%" x2="0%" y2="100%">
+                                <stop offset="0%" stop-color="pink" stop-opacity="0.75" />
+                                <stop offset="100%" stop-color="pink" stop-opacity="0" />
+                            </linearGradient>
+                        </defs>
+                        <polygon points="50,0 0,200 100,200" fill="url(#luz-pink)" />
                     </svg>
-                </button>
-            </div>
-            <div class="carrusel relative">
-                <div class="tarjetasDelCarrusel flex h-vh70 max-w-2xl max-h-128 snap-x snap-mandatory scroll-smooth overflow-x-auto scrollbar-none place-self-center"
-                    tabindex="0">
-                    <article class="tarjeta relative flex size-full shrink-0 snap-center flex-col">
-                        <picture class="h-3/4 relative">
-                            <a href="/MiPagVocaloid/html/personajes.html" class="absolute inset-0"></a>
-                                <img src="/img/VocaloidVocaloCluster.png" class="size-full object-cover">
-                        </picture>
-                        <p class="h-1/4 text-center text-xl wrap-break-word w-3/4 self-center">
-                            ¡aquí puedes encontrar algunas de las voces más conocidas en el mundo de los bancos de voces
-                            sintetizadas! 👀
-                        </p>
-                    </article>
-
-                    <article class="tarjeta relative flex size-full shrink-0 snap-center flex-col">
-                        <picture class="h-3/4 grid grid-cols-2 grid-rows-2 self-center relative">
-                            <a href="/MiPagVocaloid/html/artistas.html" class="absolute inset-0"></a>
-                            <img src="/img/Kikuo_ArtVocaloid.webp" class="size-full object-cover">
-                            <img src="/img/Deco27_ArtVocaloid.jpg" class="size-full object-cover">
-                            <img src="/img/PinocchioP_ArtVocaloid.webp" class="size-full object-cover">
-                            <img src="/img/Hachi_ArtVocaloid.jpg" class="size-full object-cover">
-                        </picture>
-                        <p class="h-1/4 text-center text-xl wrap-break-word w-3/4 self-center">
-                            si aun no los conoces ¡aquí puedes venir a conocer a algunos artistas que tambien usan
-                            Vocaloid!
-                        </p>
-                    </article>
-
-                    <article class="tarjeta relative flex size-full shrink-0 snap-center flex-col">
-                        <picture class="h-3/4 grid grid-cols-2 grid-rows-2 self-center relative">
-                            <a href="/MiPagVocaloid/html/canciones.html" class="absolute inset-0"></a>
-                            <img src="/img/NoControl_SongVocaloid.jpg" class="size-full object-cover aspect-square">
-                            <img src="/img/Flojera_SongVocaloid.jpg" class="size-full object-cover aspect-square">
-                            <img src="/img/Exorcist_SongVocaloid.jpg" class="size-full object-cover aspect-square">
-                            <img src="/img/Samsa_SongVocaloid.jpg" class="size-full object-cover aspect-square">
-                        </picture>
-                        <p class="h-1/4 text-center text-xl wrap-break-word w-3/4 self-center">
-                            tambien te comparto algunas de las canciones que me gustan de otros artistas :)
-                        </p>
-                    </article>
                 </div>
-            </div>
+                <div class="luzTriangle2 flex justify-center">
+                    <svg viewBox="0 0 100 200" preserveAspectRatio="none"
+                        class="size-full origin-top -z-10 opacity-40 max-md:-translate-y-32 -translate-y-64 delay-50">
+                        <defs>
+                            <linearGradient id="luz-green" x1="0%" y1="0%" x2="0%" y2="100%">
+                                <stop offset="0%" stop-color="green" stop-opacity="0.75" />
+                                <stop offset="100%" stop-color="green" stop-opacity="0" />
+                            </linearGradient>
+                        </defs>
+                        <polygon points="50,0 0,200 100,200" fill="url(#luz-green)" />
+                    </svg>
+                </div>
+                <div class="luzTriangle0 flex justify-center">
+                    <svg viewBox="0 0 100 200" preserveAspectRatio="none"
+                        class="size-full origin-top -z-10 opacity-40 max-md:-translate-y-32 -translate-y-64 delay-75">
+                        <defs>
+                            <linearGradient id="luz-royalblue" x1="0%" y1="0%" x2="0%" y2="100%">
+                                <stop offset="0%" stop-color="royalblue" stop-opacity="0.75" />
+                                <stop offset="100%" stop-color="royalblue" stop-opacity="0" />
+                            </linearGradient>
+                        </defs>
+                        <polygon points="50,0 0,200 100,200" fill="url(#luz-royalblue)" />
+                    </svg>
+                </div>
+            </article>
+            <article class="lucesRayitas grid grid-cols-5 absolute size-full overflow-x-hidden -z-10">
+                <div class="size-full justify-items-center relat">
+                    <div class="luzRayita0 w-0 h-full border-l opacity-10 origin-top absolute border-teal-500"></div>
+                </div>
+                <div class="size-full justify-items-center relat">
+                    <div class="luzRayita1 w-0 h-full border-l opacity-10 origin-top absolute border-teal-500"></div>
+                    <div class="luzRayita2 w-0 h-full border-r opacity-10 origin-top absolute border-pink-400"></div>
+                </div>
+                <div class="size-full justify-items-center relat">
+                    <div class="luzRayita3 w-0 h-full border-l opacity-10 origin-top absolute border-teal-500"></div>
+                    <div class="luzRayita0 w-0 h-full border-r opacity-10 origin-top absolute border-pink-400"></div>
+                </div>
+                <div class="size-full justify-items-center relat">
+                    <div class="luzRayita1 w-0 h-full border-l opacity-10 origin-top absolute border-teal-500"></div>
+                    <div class="luzRayita2 w-0 h-full border-r opacity-10 origin-top absolute border-pink-400"></div>
+                </div>
+                <div class="size-full justify-items-center relat">
+                    <div class="luzRayita3 w-0 h-full border-r opacity-10 origin-top absolute border-pink-400"></div>
+                </div>
 
 
-            <nav class="dotsCarrusel flex justify-center gap-2 mt-4">
-                <div
-                    class="dot size-3 z-10 rounded-full bg-white/25 hover:bg-white/45 [.activa]:bg-cyan-400 [.activa]:w-6 transition-width duration-500 activa">
+
+
+
+            </article>
+            <article class="tituloHero">
+                <h1 class="text-5xl font-bold flex justify-center text-center">Vocaloid & Más</h1>
+                <h3 class="text-white/85 flex justify-center text-center">¡Aquí puedes encontrar algunas de las voces
+                    más conocidas en el mundo <br> de los bancos de voces sintetizadas!</h3>
+                <div class="flex justify-center gap-4 my-4">
+                    <button type="button"
+                        class="border-0 rounded-md p-1 bg-green-600 hover:bg-green-700 cursor-pointer font-bold">
+                        <a href="/MiPagVocaloid/html/personajes.html">Ver personajes</a>
+                    </button>
+                    <button type="button"
+                        class="border border-white/10 rounded-md p-1 hover:bg-white hover:text-black cursor-pointer font-bold">
+                        <a href="/MiPagVocaloid/html/canciones.html">Ver canciones</a>
+                    </button>
                 </div>
-                <div
-                    class="dot size-3 z-10 rounded-full bg-white/25 hover:bg-white/45 [.activa]:bg-cyan-400 [.activa]:w-6 transition-width duration-500">
-                </div>
-                <div
-                    class="dot size-3 z-10 rounded-full bg-white/25 hover:bg-white/45 [.activa]:bg-cyan-400 [.activa]:w-6 transition-width duration-500">
-                </div>
-            </nav>
+                <picture class="heroPic">
+                    <img src="/img/VocaloidVocaloCluster.png" class="w-full opacity-85">
+                </picture>
+            </article>
+        </section>
+        <section class="carruselAutomatico index w-full flex justify-center flex-col">
+            <h2 class="text-2xl p-2">Conoce a las voces</h2>
+            <article class="carruselPersonajes w-3/4 h-60 flex overflow-x-hidden py-16 self-center">
+                <ul class="f1st h-full w-fit flex gap-4">
+                </ul>
+                <ul aria-hidden class="s2nd h-full w-fit flex gap-4">
+                </ul>
+            </article>
+        </section>
+        <section class="tablillaNav flex flex-col">
+            <article class="grid grid-cols-1f4f1f p-4 ">
+                <div class="px-2">Explora</div>
+                <div class="px-2"></div>
+                <div class="px-2"></div>
+            </article>
+            <article
+                class="grid grid-cols-1f4f1f hover:bg-white/5 p-4 cursor-pointer relative border-b border-white/15">
+                <a href="/MiPagVocaloid/html/personajes.html" class="absolute inset-0"></a>
+                <div class="px-2">Personajes</div>
+                <div class="px-2">Las voces sintéticas y mis palabras sobre cada una.</div>
+                <div class="px-2">Entrar</div>
+            </article>
+            <article
+                class="grid grid-cols-1f4f1f hover:bg-white/5 p-4 cursor-pointer relative border-b border-white/15">
+                <a href="/MiPagVocaloid/html/artistas.html" class="absolute inset-0"></a>
+                <div class="px-2">Artistas</div>
+                <div class="px-2">Los productores y artistas detras de las canciones.</div>
+                <div class="px-2">Entrar</div>
+            </article>
+            <article
+                class="grid grid-cols-1f4f1f hover:bg-white/5 p-4 cursor-pointer relative border-b border-white/15">
+                <a href="/MiPagVocaloid/html/canciones.html" class="absolute inset-0"></a>
+                <div class="px-2">Canciones</div>
+                <div class="px-2">Canciones para escuchar de cada voz.</div>
+                <div class="px-2">Entrar</div>
+            </article>
         </section>
     </main>
     {{>footer}}
