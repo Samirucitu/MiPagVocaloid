@@ -10,6 +10,7 @@
     --inset-vh10: 10vh;
     --height-vh70: 70vh;
     --grid-template-columns-personajes: repeat(auto-fill, 250px);
+    --grid-template-columns-1f4f1f: 1fr 4fr 1fr;
 }
 
 html {
@@ -30,7 +31,12 @@ body {
         display: flex;
         justify-content: space-between;
         width: 100%;
-        position: relative;
+        position: sticky;
+        top: 0;
+        background: rgba(40, 40, 40, .75);
+        backdrop-filter: blur(10px);
+        z-index: 1;
+        padding: 1rem;
     }
 
     main {
@@ -46,7 +52,9 @@ body {
 
     footer {
         position: relative;
-
+        display: flex;
+        flex-direction: column;
+        padding: 0 6rem;
         p {
             font-size: .8rem;
             padding: 5px;
@@ -80,20 +88,107 @@ body {
     }
 }
 
-.carruselPersonajes{
-    &:hover ul{
+.carruselPersonajes {
+    &:hover ul {
         animation-play-state: paused;
     }
-    ul{
-        animation: slideCarrusel 20000ms linear infinite;
+
+    ul {
+        animation: slideCarrusel 40000ms linear infinite;
     }
-} 
+}
+
+.Hero .contLucesVerticales{
+    grid-template-columns: repeat(auto-fit, minmax(40px, 1fr));
+    & .cambioAltura0{
+        animation: cambioAltura 580ms infinite alternate;
+    }
+    & .cambioAltura1{
+        animation: cambioAltura 800ms infinite alternate;
+    }
+    & .cambioAltura2{
+        animation: cambioAltura 1000ms infinite alternate;
+    }
+    & .cambioAltura3{
+        animation: cambioAltura 700ms infinite alternate;
+    }
+    & .cambioAltura4{
+        animation: cambioAltura 900ms infinite alternate;
+    }
+}
+
+.luzTriangle0 svg {
+    animation: mueveTriangulo 3500ms infinite alternate;
+}
+
+.luzTriangle1 svg {
+    animation: mueveTriangulo 2750ms infinite alternate;
+}
+.luzTriangle2 svg {
+    animation: mueveTriangulo 3000ms infinite alternate;
+}
+
+.lucesRayitas .luzRayita0{
+    animation: mueveRayita 2800ms infinite alternate;
+}
+.lucesRayitas .luzRayita1{
+    animation: mueveRayita 1700ms infinite alternate;
+}
+.lucesRayitas .luzRayita2{
+    animation: mueveRayita 2000ms infinite alternate;
+}
+.lucesRayitas .luzRayita3{
+    animation: mueveRayita 3200ms infinite alternate;
+}
+
+.heroPic img {
+    animation: imgAnim 1000ms infinite alternate;
+}
 
 @keyframes slideCarrusel {
-    to{
+    to {
         transform: translateX(-100%);
     }
 }
+
 @view-transition {
     navigation: auto;
+}
+
+@keyframes cambioAltura {
+    from{
+        height: 1px;
+    }
+    to{
+        height: 100%;
+    }
+}
+
+@keyframes mueveTriangulo {
+    from{
+        rotate: -25deg;
+    }
+    to{
+        rotate: 25deg;
+    }
+}
+
+@keyframes imgAnim {
+    from{
+        transform: translateY(0);
+        filter: drop-shadow(0 0 25px teal);
+    }
+    to{
+        transform: translateY(-15px);
+        filter: drop-shadow(0 0 25px hotpink);
+    }
+}
+
+@keyframes mueveRayita {
+    from{
+        transform: rotate(-18deg);
+    }
+    to{
+        transform: rotate(18deg);
+    }
 }
